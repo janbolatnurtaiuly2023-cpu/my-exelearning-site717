@@ -1,0 +1,2255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261031221716NBMB3T</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20261031221716MJRW38</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Тригонометрия в жизни</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>zhanmabek</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>ru</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796803537993</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_extraHeadContent</key>
+    <value>Учащиеся 9–10 классов, 14–16 лет</value>
+  </odeProperty>
+  <odeProperty>
+    <key>footer</key>
+    <value>Проект с измерениями, расчётами и защитой</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>95ca3e7e-faf6-415c-b53e-b171c8039fdd</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Как измерить то, до чего нельзя достать?</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Как измерить то, до чего нельзя достать?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Как измерить то, до чего нельзя достать?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Как измерить то, до чего нельзя достать?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mvwlnat5-hl523ecle</odePageId>
+  <odeParentPageId>95ca3e7e-faf6-415c-b53e-b171c8039fdd</odeParentPageId>
+  <pageName>Блок 1. Цели и мотивация</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Блок 1. Цели и мотивация</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Блок 1. Цели и мотивация</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Блок 1. Цели и мотивация</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mvwlnat5-hl523ecle</odePageId>
+      <odeBlockId>block-mvwluf0j-h2tdqq414</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mvwlnat5-hl523ecle</odePageId>
+          <odeBlockId>block-mvwluf0j-h2tdqq414</odeBlockId>
+          <odeIdeviceId>idevice-1793463471234-fazn9cmhc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>Оқушы объектіден белгілі бір қашықтықта тұрып, смартфондағы клинометр арқылы көтерілу бұрышын өлшейді.</h3>
+<h6>Формула:</h6>
+<p>\[ H=d\cdot\tan(\alpha)+h_0 \]</p>
+<p>Мұндағы:</p>
+<p>\(H\) – объектінің толық биіктігі;<br />\(d\) – объектіден бақылаушыға дейінгі қашықтық;<br />\(\alpha\) – көтерілу бұрышы;<br />\(h_0\) – смартфонның жерден биіктігі.</p>
+<p>Мысал:</p>
+<p>Мектепке дейінгі қашықтық – 20 м;<br />Бұрыш – 35°;<br />Көз деңгейі – 1,5 м.<br />\[ H=20\cdot\tan35^\circ+1,5 \]<br />\[ H\approx14+1,5=15,5\text{ м} \]<br />Демек, мектеп ғимаратының биіктігі шамамен 15,5 метр.</p>
+<h5>2. Екінші тәсіл – көлеңке арқылы өлшеу</h5>
+<p><img src="{{context_path}}/content/resources/mceclip0.png" /></p>
+<p>Бұл әдіс ұқсас үшбұрыштарға негізделеді.</p>
+<p>\[ \frac{H}{L}=\frac{h}{l} \]<br />Осыдан:</p>
+<p>\[ H=\frac{L\cdot h}{l} \]<br />Мысалы:</p>
+<p>Ағаштың көлеңкесі – 12 м;<br />Бойы 1,5 м оқушының көлеңкесі – 2 м.<br />\[ H=\frac{12\cdot1,5}{2}=9\text{ м} \]<br />Ағаштың биіктігі – 9 метр.</p>
+<h5>3. Практикалық тапсырма</h5>
+<p>Оқушыларды шағын топтарға бөліп, мектеп ауласындағы ағаштың немесе бағананың биіктігін екі әдіспен анықтауды ұсыныңыз.</p>
+<table border="1" style="width: 99.9791%; height: 164px;">
+<tbody>
+<tr style="height: 32.8px;">
+<td style="width: 33.312%; height: 32.8px; text-align: center;">Тапсырма</td>
+<td style="width: 33.312%; height: 32.8px; text-align: center;">1-әдіс</td>
+<td style="width: 33.3133%; height: 32.8px; text-align: center;">2-әдіс</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 33.312%; height: 32.8px; text-align: center;">Қашықтық</td>
+<td style="width: 33.312%; height: 32.8px; text-align: center;">Өлшеу</td>
+<td style="width: 33.3133%; height: 32.8px; text-align: center;">-</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 33.312%; height: 32.8px; text-align: center;">Бұрыш</td>
+<td style="width: 33.312%; height: 32.8px; text-align: center;">Өлшеу</td>
+<td style="width: 33.3133%; height: 32.8px; text-align: center;">-</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 33.312%; height: 32.8px; text-align: center;">Көлеңке ұзындығы</td>
+<td style="width: 33.312%; height: 32.8px; text-align: center;">-</td>
+<td style="width: 33.3133%; height: 32.8px; text-align: center;">Өлшеу</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 33.312%; height: 32.8px; text-align: center;">Биіктік</td>
+<td style="width: 33.312%; height: 32.8px; text-align: center;">Есептеу</td>
+<td style="width: 33.3133%; height: 32.8px; text-align: center;">Есептеу</td>
+</tr>
+</tbody>
+</table>
+<p>Зерттеу сұрақтары:</p>
+<p>Екі әдіспен алынған нәтижелер неге ерекшеленуі мүмкін?<br />Қай әдіс дәлірек нәтиже берді?<br />Смартфондағы клинометр көрсеткішіне қандай факторлар әсер етеді?</p>
+<h5>4. Қажетті құралдар</h5>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/mceclip2.png" width="269" height="279" />    </p>
+<p>Смартфон және клинометр</p>
+<p>Бұрышты өлшеуге арналған.</p>
+<p><img src="{{context_path}}/content/resources/mceclip3.png" width="294" height="250" /></p>
+<p>Рулетка</p>
+<p>Арақашықтықты анықтауға арналған.</p>
+<p><img src="{{context_path}}/content/resources/mceclip4.png" width="207" height="247" /></p>
+<p>Калькулятор</p>
+<p>Тангенс пен биіктікті есептеуге арналған.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1793463471234-fazn9cmhc","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<h3>Оқушы объектіден белгілі бір қашықтықта тұрып, смартфондағы клинометр арқылы көтерілу бұрышын өлшейді.</h3>\n<h6>Формула:</h6>\n<p>\\[ H=d\\cdot\\tan(\\alpha)+h_0 \\]</p>\n<p>Мұндағы:</p>\n<p>\\(H\\) – объектінің толық биіктігі;<br />\\(d\\) – объектіден бақылаушыға дейінгі қашықтық;<br />\\(\\alpha\\) – көтерілу бұрышы;<br />\\(h_0\\) – смартфонның жерден биіктігі.</p>\n<p>Мысал:</p>\n<p>Мектепке дейінгі қашықтық – 20 м;<br />Бұрыш – 35°;<br />Көз деңгейі – 1,5 м.<br />\\[ H=20\\cdot\\tan35^\\circ+1,5 \\]<br />\\[ H\\approx14+1,5=15,5\\text{ м} \\]<br />Демек, мектеп ғимаратының биіктігі шамамен 15,5 метр.</p>\n<h5>2. Екінші тәсіл – көлеңке арқылы өлшеу</h5>\n<p><img src=\"{{context_path}}/content/resources/mceclip0.png\" /></p>\n<p>Бұл әдіс ұқсас үшбұрыштарға негізделеді.</p>\n<p>\\[ \\frac{H}{L}=\\frac{h}{l} \\]<br />Осыдан:</p>\n<p>\\[ H=\\frac{L\\cdot h}{l} \\]<br />Мысалы:</p>\n<p>Ағаштың көлеңкесі – 12 м;<br />Бойы 1,5 м оқушының көлеңкесі – 2 м.<br />\\[ H=\\frac{12\\cdot1,5}{2}=9\\text{ м} \\]<br />Ағаштың биіктігі – 9 метр.</p>\n<h5>3. Практикалық тапсырма</h5>\n<p>Оқушыларды шағын топтарға бөліп, мектеп ауласындағы ағаштың немесе бағананың биіктігін екі әдіспен анықтауды ұсыныңыз.</p>\n<table border=\"1\" style=\"width: 99.9791%; height: 164px;\">\n<tbody>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 33.312%; height: 32.8px; text-align: center;\">Тапсырма</td>\n<td style=\"width: 33.312%; height: 32.8px; text-align: center;\">1-әдіс</td>\n<td style=\"width: 33.3133%; height: 32.8px; text-align: center;\">2-әдіс</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 33.312%; height: 32.8px; text-align: center;\">Қашықтық</td>\n<td style=\"width: 33.312%; height: 32.8px; text-align: center;\">Өлшеу</td>\n<td style=\"width: 33.3133%; height: 32.8px; text-align: center;\">-</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 33.312%; height: 32.8px; text-align: center;\">Бұрыш</td>\n<td style=\"width: 33.312%; height: 32.8px; text-align: center;\">Өлшеу</td>\n<td style=\"width: 33.3133%; height: 32.8px; text-align: center;\">-</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 33.312%; height: 32.8px; text-align: center;\">Көлеңке ұзындығы</td>\n<td style=\"width: 33.312%; height: 32.8px; text-align: center;\">-</td>\n<td style=\"width: 33.3133%; height: 32.8px; text-align: center;\">Өлшеу</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 33.312%; height: 32.8px; text-align: center;\">Биіктік</td>\n<td style=\"width: 33.312%; height: 32.8px; text-align: center;\">Есептеу</td>\n<td style=\"width: 33.3133%; height: 32.8px; text-align: center;\">Есептеу</td>\n</tr>\n</tbody>\n</table>\n<p>Зерттеу сұрақтары:</p>\n<p>Екі әдіспен алынған нәтижелер неге ерекшеленуі мүмкін?<br />Қай әдіс дәлірек нәтиже берді?<br />Смартфондағы клинометр көрсеткішіне қандай факторлар әсер етеді?</p>\n<h5>4. Қажетті құралдар</h5>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/mceclip2.png\" width=\"269\" height=\"279\" />    </p>\n<p>Смартфон және клинометр</p>\n<p>Бұрышты өлшеуге арналған.</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip3.png\" width=\"294\" height=\"250\" /></p>\n<p>Рулетка</p>\n<p>Арақашықтықты анықтауға арналған.</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip4.png\" width=\"207\" height=\"247\" /></p>\n<p>Калькулятор</p>\n<p>Тангенс пен биіктікті есептеуге арналған.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mvwm9xqz-nwrwaspyl</odePageId>
+  <odeParentPageId>95ca3e7e-faf6-415c-b53e-b171c8039fdd</odeParentPageId>
+  <pageName>Блок 2. Задача Фалеса </pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Блок 2. Задача Фалеса </value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Блок 2. Задача Фалеса </value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mvwm9xqz-nwrwaspyl</odePageId>
+      <odeBlockId>block-mvwmbjtx-sk4q6s7cs</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mvwm9xqz-nwrwaspyl</odePageId>
+          <odeBlockId>block-mvwmbjtx-sk4q6s7cs</odeBlockId>
+          <odeIdeviceId>idevice-1793464270628-036yyt05f</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/mceclip5.png" /></p>
+<p>Согласно легенде, древнегреческий учёный Фалес Милетский определил высоту египетской пирамиды с помощью её тени.</p>
+<p>Он дождался момента, когда тень вертикальной палки стала равна длине самой палки.</p>
+<p>Например, если палка высотой 1 метр отбрасывает тень длиной 1 метр, то высота любого вертикального предмета в этот момент равна длине его тени.</p>
+<p>Почему это работает?</p>
+<p>В этот момент солнечные лучи падают под углом 45° к поверхности земли. Образуется прямоугольный равнобедренный треугольник, у которого высота равна основанию (длине тени).</p>
+<p><img src="{{context_path}}/content/resources/mceclip6.png" /></p>
+<p>Для определения высоты пирамиды необходимо измерить длину её тени. Если измеряется тень пирамиды от центра основания, нужно дополнительно учесть расстояние от центра до края основания — половину стороны квадратного основания.</p>
+<p>Подумайте и ответьте:</p>
+<p>Почему высота палки равна длине её тени?<br />Как изменится длина тени, если Солнце будет находиться ниже над горизонтом?<br />Почему для измерения высоты пирамиды важно учитывать её основание?<br />Связь с жизнью: подобные методы измерения применяются в геодезии, строительстве, архитектуре и картографии.</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1793464270628-036yyt05f","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<p><img src=\"{{context_path}}/content/resources/mceclip5.png\" /></p>\n<p>Согласно легенде, древнегреческий учёный Фалес Милетский определил высоту египетской пирамиды с помощью её тени.</p>\n<p>Он дождался момента, когда тень вертикальной палки стала равна длине самой палки.</p>\n<p>Например, если палка высотой 1 метр отбрасывает тень длиной 1 метр, то высота любого вертикального предмета в этот момент равна длине его тени.</p>\n<p>Почему это работает?</p>\n<p>В этот момент солнечные лучи падают под углом 45° к поверхности земли. Образуется прямоугольный равнобедренный треугольник, у которого высота равна основанию (длине тени).</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip6.png\" /></p>\n<p>Для определения высоты пирамиды необходимо измерить длину её тени. Если измеряется тень пирамиды от центра основания, нужно дополнительно учесть расстояние от центра до края основания — половину стороны квадратного основания.</p>\n<p>Подумайте и ответьте:</p>\n<p>Почему высота палки равна длине её тени?<br />Как изменится длина тени, если Солнце будет находиться ниже над горизонтом?<br />Почему для измерения высоты пирамиды важно учитывать её основание?<br />Связь с жизнью: подобные методы измерения применяются в геодезии, строительстве, архитектуре и картографии.</p>\n<p></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mvwm9xqz-nwrwaspyl</odePageId>
+      <odeBlockId>block-mwqjlq6x-4g4zlmck7</odeBlockId>
+      <blockName>Interactive video</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mvwm9xqz-nwrwaspyl</odePageId>
+          <odeBlockId>block-mwqjlq6x-4g4zlmck7</odeBlockId>
+          <odeIdeviceId>idevice-1795273691864-95mwv2h6a</odeIdeviceId>
+          <odeIdeviceTypeName>interactive-video</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="game-evaluation-ids js-hidden" data-id="idevice-1795273691864-95mwv2h6a" data-evaluationb="false" data-evaluationid="f15c17a0-40d8-487f-b22b-dbd53a37de1f"></div>			<div class="exe-interactive-video">				<p id="exe-interactive-video-file" class="js-hidden">					<a href="https://www.youtube.com/watch?v=I0FOFJfWOXo?si=4OckNTj69kwNQ447">com/watch?v=I0FOFJfWOXo?si=4OckNTj69kwNQ447</a>				</p>				<script id="exe-interactive-video-contents" type="application/json">					
+{"slides":[],"i18n":{"start":"Start","results":"Results","slide":"Slide (frame)","score":"Score","seen":"Seen","total":"Total","seeAll":"see all the slides and answer all the questions","noSlides":"This video has no interactive elements.","goOn":"Continue","error":"Error","dataError":"Incompatible code","onlyOne":"Only one interactive video per page.","cover":"Cover","fsWarning":"Exit the fullscreen mode (Esc) to see the current slide","right":"Right!","wrong":"Wrong","sortableListInstructions":"Drag and drop or use the arrows.","up":"Move up","down":"Move down","rightAnswer":"Right answer:","notAnswered":"Please finish the activity","check":"Check","newWindow":"New Window","msgSaveAuto":"Your score will be automatically saved after each question.","msgYouScore":"Your score","msgYouLastScore":"The last score saved is","msgActityComply":"You have already done this activity.","msgPlaySeveralTimes":"You can do this activity as many times as you want","msgScoreScorm":"The score can't be saved because this page is not part of a SCORM package.","msgEndGameScore":"Please start the game before saving your score.","msgSeveralScore":"You can save the score as many times as you want","msgOnlySaveScore":"You can only save the score once!","msgOnlySave":"You can only save once","msgOnlySaveAuto":"Your score will be saved after each question. You can only play once.","msgUncompletedActivity":"Incomplete activity","msgSuccessfulActivity":"Activity: Passed. Score: %s","msgUnsuccessfulActivity":"Activity: Not passed. Score: %s","msgPassScore":"Minimum score needed to pass this activity: %s","msgTypeGame":"Interactive video","youtubePreviewNotice":"YouTube videos cannot be embedded in preview mode. They will work correctly when exported and served from a web server."},"scorm":{"isScorm":0,"textButtonScorm":"Save score","repeatActivity":true,"weighted":100},"scoreNIA":false,"evaluation":false,"evaluationID":"f15c17a0-40d8-487f-b22b-dbd53a37de1f","passScoreMode":"global","passScoreCustom":5,"ideviceID":"idevice-1795273691864-95mwv2h6a"}				</script>			</div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mvwme550-mgh9ho6n3</odePageId>
+  <odeParentPageId>95ca3e7e-faf6-415c-b53e-b171c8039fdd</odeParentPageId>
+  <pageName>Блок 3. Теория. Способ 1: тангенс угла</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Блок 3. Теория. Способ 1: тангенс угла</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Блок 3. Теория. Способ 1: тангенс угла</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mvwme550-mgh9ho6n3</odePageId>
+      <odeBlockId>block-mvwmel3x-75rqcmkxn</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mvwme550-mgh9ho6n3</odePageId>
+          <odeBlockId>block-mvwmel3x-75rqcmkxn</odeBlockId>
+          <odeIdeviceId>idevice-1793464412252-9641fynk4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h6>1. Прямоугольный треугольник<br />Для острого угла \(\alpha\) тригонометрические функции определяются следующим образом:</h6>
+<p>\(\sin\alpha\) = противолежащий катет / гипотенуза;<br />\(\cos\alpha\) = прилежащий катет / гипотенуза;<br />\(\operatorname{tg}\alpha\) = противолежащий катет / прилежащий катет.</p>
+<p><img src="{{context_path}}/content/resources/mceclip7.png" /></p>
+<h5>2. Идея способа</h5>
+<p>Представим, что вы стоите на определённом расстоянии от дерева и смотрите на его верхушку.</p>
+<p>Образуются три линии:</p>
+<p>горизонтальная линия от ваших глаз до дерева;<br />вертикальная линия дерева;<br />луч зрения от ваших глаз до верхушки.<br />Они образуют прямоугольный треугольник.</p>
+<p>Горизонтальный катет равен расстоянию до дерева \(d\), а вертикальный катет показывает высоту дерева над уровнем ваших глаз.</p>
+<p>Из определения тангенса можно определить эту высоту.</p>
+<p><img src="{{context_path}}/content/resources/mceclip8.png" /></p>
+<h5>3. Формула расчёта</h5>
+<p>\[ H=d\cdot\tan\alpha+h_0 \]</p>
+<p>Где:</p>
+<table border="1" style="width: 100.396%; height: 185.2px;" height="186">
+<tbody>
+<tr style="height: 33.7375px;">
+<td style="width: 49.9902%; height: 33.7375px; text-align: center;">Обозначение</td>
+<td style="width: 49.9902%; height: 33.7375px; text-align: center;">Значение</td>
+</tr>
+<tr style="height: 33.7375px;">
+<td style="width: 49.9902%; height: 33.7375px; text-align: center;">\(H\)</td>
+<td style="width: 49.9902%; height: 33.7375px; text-align: center;">Полная высота объекта</td>
+</tr>
+<tr style="height: 33.7375px;">
+<td style="width: 49.9902%; height: 33.7375px; text-align: center;">\(d\)</td>
+<td style="width: 49.9902%; height: 33.7375px; text-align: center;">Расстояние до основания объекта</td>
+</tr>
+<tr style="height: 33.7375px;">
+<td style="width: 49.9902%; height: 33.7375px; text-align: center;">\(\alpha\)</td>
+<td style="width: 49.9902%; height: 33.7375px; text-align: center;">Угол возвышения</td>
+</tr>
+<tr style="height: 50.25px;">
+<td style="width: 49.9902%; height: 50.25px; text-align: center;">\(h_0\)</td>
+<td style="width: 49.9902%; height: 50.25px; text-align: center;">
+<p>Высота глаз над землёй</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p></p>
+<h5>4. Таблица значений тангенса</h5>
+<table border="1" style="width: 99.9791%; height: 262.4px;">
+<tbody>
+<tr style="height: 32.8px;">
+<td style="width: 49.9687%; height: 32.8px; text-align: center;">Угол α</td>
+<td style="width: 49.9687%; height: 32.8px; text-align: center;">tg α</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 49.9687%; height: 32.8px; text-align: center;">15°</td>
+<td style="width: 49.9687%; height: 32.8px; text-align: center;">0,27</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 49.9687%; height: 32.8px; text-align: center;">20°</td>
+<td style="width: 49.9687%; height: 32.8px; text-align: center;">0,36</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 49.9687%; height: 32.8px; text-align: center;">30°</td>
+<td style="width: 49.9687%; height: 32.8px; text-align: center;">0,58</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 49.9687%; height: 32.8px; text-align: center;">40°</td>
+<td style="width: 49.9687%; height: 32.8px; text-align: center;">0,84</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 49.9687%; height: 32.8px; text-align: center;">45°</td>
+<td style="width: 49.9687%; height: 32.8px; text-align: center;">1,00</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 49.9687%; height: 32.8px; text-align: center;">50°</td>
+<td style="width: 49.9687%; height: 32.8px; text-align: center;">1,19</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 49.9687%; height: 32.8px; text-align: center;">60°</td>
+<td style="width: 49.9687%; height: 32.8px; text-align: center;">1,73</td>
+</tr>
+</tbody>
+</table>
+<p></p>
+<h5>5. Алгоритм измерения</h5>
+<p>Шаг 1. Выберите ровную площадку, с которой видны верхушка и основание объекта.</p>
+<p>Шаг 2. Измерьте расстояние \(d\) до основания объекта.</p>
+<p>Шаг 3. Наведите смартфон на верхушку и запишите угол \(\alpha\).</p>
+<p>Шаг 4. Найдите значение тангенса угла по таблице или калькулятору.</p>
+<p>Шаг 5. Вычислите высоту объекта.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1793464412252-9641fynk4","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<h6>1. Прямоугольный треугольник<br />Для острого угла \\(\\alpha\\) тригонометрические функции определяются следующим образом:</h6>\n<p>\\(\\sin\\alpha\\) = противолежащий катет / гипотенуза;<br />\\(\\cos\\alpha\\) = прилежащий катет / гипотенуза;<br />\\(\\operatorname{tg}\\alpha\\) = противолежащий катет / прилежащий катет.</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip7.png\" /></p>\n<h5>2. Идея способа</h5>\n<p>Представим, что вы стоите на определённом расстоянии от дерева и смотрите на его верхушку.</p>\n<p>Образуются три линии:</p>\n<p>горизонтальная линия от ваших глаз до дерева;<br />вертикальная линия дерева;<br />луч зрения от ваших глаз до верхушки.<br />Они образуют прямоугольный треугольник.</p>\n<p>Горизонтальный катет равен расстоянию до дерева \\(d\\), а вертикальный катет показывает высоту дерева над уровнем ваших глаз.</p>\n<p>Из определения тангенса можно определить эту высоту.</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip8.png\" /></p>\n<h5>3. Формула расчёта</h5>\n<p>\\[ H=d\\cdot\\tan\\alpha+h_0 \\]</p>\n<p>Где:</p>\n<table border=\"1\" style=\"width: 100.396%; height: 185.2px;\" height=\"186\">\n<tbody>\n<tr style=\"height: 33.7375px;\">\n<td style=\"width: 49.9902%; height: 33.7375px; text-align: center;\">Обозначение</td>\n<td style=\"width: 49.9902%; height: 33.7375px; text-align: center;\">Значение</td>\n</tr>\n<tr style=\"height: 33.7375px;\">\n<td style=\"width: 49.9902%; height: 33.7375px; text-align: center;\">\\(H\\)</td>\n<td style=\"width: 49.9902%; height: 33.7375px; text-align: center;\">Полная высота объекта</td>\n</tr>\n<tr style=\"height: 33.7375px;\">\n<td style=\"width: 49.9902%; height: 33.7375px; text-align: center;\">\\(d\\)</td>\n<td style=\"width: 49.9902%; height: 33.7375px; text-align: center;\">Расстояние до основания объекта</td>\n</tr>\n<tr style=\"height: 33.7375px;\">\n<td style=\"width: 49.9902%; height: 33.7375px; text-align: center;\">\\(\\alpha\\)</td>\n<td style=\"width: 49.9902%; height: 33.7375px; text-align: center;\">Угол возвышения</td>\n</tr>\n<tr style=\"height: 50.25px;\">\n<td style=\"width: 49.9902%; height: 50.25px; text-align: center;\">\\(h_0\\)</td>\n<td style=\"width: 49.9902%; height: 50.25px; text-align: center;\">\n<p>Высота глаз над землёй</p>\n</td>\n</tr>\n</tbody>\n</table>\n<p></p>\n<h5>4. Таблица значений тангенса</h5>\n<table border=\"1\" style=\"width: 99.9791%; height: 262.4px;\">\n<tbody>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 49.9687%; height: 32.8px; text-align: center;\">Угол α</td>\n<td style=\"width: 49.9687%; height: 32.8px; text-align: center;\">tg α</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 49.9687%; height: 32.8px; text-align: center;\">15°</td>\n<td style=\"width: 49.9687%; height: 32.8px; text-align: center;\">0,27</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 49.9687%; height: 32.8px; text-align: center;\">20°</td>\n<td style=\"width: 49.9687%; height: 32.8px; text-align: center;\">0,36</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 49.9687%; height: 32.8px; text-align: center;\">30°</td>\n<td style=\"width: 49.9687%; height: 32.8px; text-align: center;\">0,58</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 49.9687%; height: 32.8px; text-align: center;\">40°</td>\n<td style=\"width: 49.9687%; height: 32.8px; text-align: center;\">0,84</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 49.9687%; height: 32.8px; text-align: center;\">45°</td>\n<td style=\"width: 49.9687%; height: 32.8px; text-align: center;\">1,00</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 49.9687%; height: 32.8px; text-align: center;\">50°</td>\n<td style=\"width: 49.9687%; height: 32.8px; text-align: center;\">1,19</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 49.9687%; height: 32.8px; text-align: center;\">60°</td>\n<td style=\"width: 49.9687%; height: 32.8px; text-align: center;\">1,73</td>\n</tr>\n</tbody>\n</table>\n<p></p>\n<h5>5. Алгоритм измерения</h5>\n<p>Шаг 1. Выберите ровную площадку, с которой видны верхушка и основание объекта.</p>\n<p>Шаг 2. Измерьте расстояние \\(d\\) до основания объекта.</p>\n<p>Шаг 3. Наведите смартфон на верхушку и запишите угол \\(\\alpha\\).</p>\n<p>Шаг 4. Найдите значение тангенса угла по таблице или калькулятору.</p>\n<p>Шаг 5. Вычислите высоту объекта.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mvwmpxsu-r1l7lc0zy</odePageId>
+  <odeParentPageId>95ca3e7e-faf6-415c-b53e-b171c8039fdd</odeParentPageId>
+  <pageName>Блок 4. Теория. Способ 2: тень и подобные треугольники </pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Блок 4. Теория. Способ 2: тень и подобные треугольники </value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Блок 4. Теория. Способ 2: тень и подобные треугольники </value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mvwmpxsu-r1l7lc0zy</odePageId>
+      <odeBlockId>block-mvwmr746-prijnxlry</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mvwmpxsu-r1l7lc0zy</odePageId>
+          <odeBlockId>block-mvwmr746-prijnxlry</odeBlockId>
+          <odeIdeviceId>idevice-1793465000645-rw8k7p9cm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p></p>
+<p>Этот способ позволяет находить высоту предмета, используя его тень и тень другого предмета известной высоты.</p>
+<h5><strong>1. Основная идея</strong><br />Когда солнце освещает два предмета, они отбрасывают тени. Если солнечные лучи падают под одинаковым углом, образуются подобные прямоугольные треугольники.</h5>
+<p>Например:</p>
+<p>Мы знаем высоту человека — 1,5 м.<br />Длина его тени — 2 м.<br />Длина тени дерева — 8 м.<br />Нужно найти высоту дерева.</p>
+<h6><br /><strong>2. Главное правило</strong><br />У подобных треугольников соответствующие стороны пропорциональны.</h6>
+<p>Используем формулу:</p>
+<p>\[ \frac{H_1}{L_1}=\frac{H_2}{L_2} \]<br />Где:</p>
+<p>\(H_1\) — высота первого предмета;<br />\(L_1\) — длина его тени;<br />\(H_2\) — высота второго предмета;<br />\(L_2\) — длина его тени.<br /><strong>3. Пример решения</strong><br />Задача: Человек высотой 1,5 м отбрасывает тень длиной 2 м. Дерево отбрасывает тень длиной 8 м. Найдите высоту дерева.</p>
+<p>Решение:</p>
+<p>Записываем пропорцию:</p>
+<p>\[ \frac{1,5}{2}=\frac{H}{8} \]<br />Перемножаем крест-накрест:</p>
+<h6>\[ 2H=1,5\cdot 8 \]<br />\[ 2H=12 \]<br />\[ H=6 \]<br />Ответ: 6 метров<br /><strong>4. Как запомнить способ?</strong><br />Измеряем высоту известного предмета.<br />Измеряем длину его тени.<br />Измеряем длину тени неизвестного предмета.<br />Составляем пропорцию.<br />Находим неизвестную высоту.<br />Главное: чем длиннее тень предмета при одинаковом угле солнечных лучей, тем выше сам предмет.</h6>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1793465000645-rw8k7p9cm","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<p></p>\n<p>Этот способ позволяет находить высоту предмета, используя его тень и тень другого предмета известной высоты.</p>\n<h5><strong>1. Основная идея</strong><br />Когда солнце освещает два предмета, они отбрасывают тени. Если солнечные лучи падают под одинаковым углом, образуются подобные прямоугольные треугольники.</h5>\n<p>Например:</p>\n<p>Мы знаем высоту человека — 1,5 м.<br />Длина его тени — 2 м.<br />Длина тени дерева — 8 м.<br />Нужно найти высоту дерева.</p>\n<h6><br /><strong>2. Главное правило</strong><br />У подобных треугольников соответствующие стороны пропорциональны.</h6>\n<p>Используем формулу:</p>\n<p>\\[ \\frac{H_1}{L_1}=\\frac{H_2}{L_2} \\]<br />Где:</p>\n<p>\\(H_1\\) — высота первого предмета;<br />\\(L_1\\) — длина его тени;<br />\\(H_2\\) — высота второго предмета;<br />\\(L_2\\) — длина его тени.<br /><strong>3. Пример решения</strong><br />Задача: Человек высотой 1,5 м отбрасывает тень длиной 2 м. Дерево отбрасывает тень длиной 8 м. Найдите высоту дерева.</p>\n<p>Решение:</p>\n<p>Записываем пропорцию:</p>\n<p>\\[ \\frac{1,5}{2}=\\frac{H}{8} \\]<br />Перемножаем крест-накрест:</p>\n<h6>\\[ 2H=1,5\\cdot 8 \\]<br />\\[ 2H=12 \\]<br />\\[ H=6 \\]<br />Ответ: 6 метров<br /><strong>4. Как запомнить способ?</strong><br />Измеряем высоту известного предмета.<br />Измеряем длину его тени.<br />Измеряем длину тени неизвестного предмета.<br />Составляем пропорцию.<br />Находим неизвестную высоту.<br />Главное: чем длиннее тень предмета при одинаковом угле солнечных лучей, тем выше сам предмет.</h6>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mw39qbfk-vfe2skyjn</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Архитектура и строительство</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Архитектура и строительство</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Архитектура и строительство</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mw39qbfk-vfe2skyjn</odePageId>
+      <odeBlockId>block-mw39tv9q-cot5r73e8</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mw39qbfk-vfe2skyjn</odePageId>
+          <odeBlockId>block-mw39tv9q-cot5r73e8</odeBlockId>
+          <odeIdeviceId>idevice-1793866553482-5a2vwgprw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h5>Архитектурада тригонометрия не үшін қажет?</h5>
+<p>Архитектура мен құрылыста тригонометрия ғимараттардың өлшемдерін есептеу үшін қолданылады.</p>
+<p>Мысалы:</p>
+<p>үйдің шатырын жобалау;<br />ғимаратқа пандус салу;<br />баспалдақтың көлбеулігін анықтау;<br />конструкцияның биіктігі мен ұзындығын есептеу.<br />Бұл есептерді шешуде тікбұрышты үшбұрыш пен тригонометриялық функциялар қолданылады.</p>
+<h5>2. Пандустың көлбеулігін есептеу</h5>
+<p><img src="{{context_path}}/content/resources/mceclip0_1.png" width="542" height="214" /></p>
+<p>Пандус — ғимаратқа көтерілуге арналған көлбеу жол.</p>
+<p>Оны есептеу үшін үш өлшем қажет болуы мүмкін:</p>
+<p>h — биіктік;<br />d — горизонталь ұзындық;<br />L — пандустың көлбеу ұзындығы;<br />α — көлбеулік бұрышы.<br />Мысалы, пандустың биіктігі 1,5 м, ал горизонталь ұзындығы 6 м болсын.</p>
+<p>Көлбеулік бұрышын табу үшін тангенс формуласын қолданамыз:</p>
+<p>\[ \tan\alpha=\frac{h}{d} \]<br />Мәндерін қоямыз:</p>
+<p>\[ \tan\alpha=\frac{1.5}{6}=0.25 \]<br />\[ \alpha=\arctan(0.25)\approx14^\circ \]</p>
+<p>Демек, пандустың көлбеулік бұрышы шамамен 14°.</p>
+<h5>3. Шатырдың биіктігін есептеу</h5>
+<p><img src="{{context_path}}/content/resources/mceclip1_1.png" width="530" height="318" /></p>
+<p>Мысалы:</p>
+<p>шатырдың горизонталь ұзындығы — 4 м;<br />көлбеулік бұрышы — 30°;<br />биіктігін табу керек.<br />Тангенс формуласын пайдаланамыз:</p>
+<p>\[ \tan\alpha=\frac{h}{d} \]<br />Осыдан биіктік:</p>
+<p>\[ h=d\cdot\tan\alpha \]<br />Есептейміз:</p>
+<p>\[ h=4\cdot\tan30^\circ \]<br />\[ h=4\cdot0.577\approx2.31\text{ м} \]<br />Жауабы: шатырдың биіктігі шамамен 2,31 м.</p>
+<h5>4. Көлбеу конструкцияның ұзындығын табу</h5>
+<p><img src="{{context_path}}/content/resources/mceclip2_1.png" width="528" height="255" /></p>
+<p>Егер биіктік пен көлбеулік бұрышы белгілі болса, конструкцияның ұзындығын синус арқылы табуға болады:</p>
+<p>\[ \sin\alpha=\frac{h}{L} \]<br />Осыдан:</p>
+<p>\[ L=\frac{h}{\sin\alpha} \]<br />Мысалы, биіктік 2 м, бұрыш 30°:</p>
+<p>\[ L=\frac{2}{\sin30^\circ} =\frac{2}{0.5}=4\text{ м} \]<br />Жауабы: көлбеу конструкцияның ұзындығы 4 м.</p>
+<h5>5. Есте сақтайтын негізгі формулалар</h5>
+<table border="1" style="width: 99.9791%; height: 98.4px;">
+<tbody>
+<tr style="height: 32.8px;">
+<td style="width: 49.9687%; height: 32.8px;">Не табамыз?</td>
+<td style="width: 49.9687%; height: 32.8px;">Формула</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 49.9687%; height: 32.8px;">Биіктік</td>
+<td style="width: 49.9687%; height: 32.8px;">\(h=d\cdot\tan\alpha\)</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 49.9687%; height: 32.8px;">Горизонталь ұзындық</td>
+<td style="width: 49.9687%; height: 32.8px;">\(d=\frac{h}{\tan\alpha}\)</td>
+</tr>
+<tr>
+<td style="width: 49.9687%;">Көлбеу ұзындық</td>
+<td style="width: 49.9687%;">\(L=\frac{h}{\sin\alpha}\)</td>
+</tr>
+<tr>
+<td style="width: 49.9687%;">Бұрыш</td>
+<td style="width: 49.9687%;">\(\alpha=\arctan\frac{h}{d}\)</td>
+</tr>
+</tbody>
+</table>
+<h6></h6>
+<h6>Қарапайым түрде есте сақта:</h6>
+<p>Тангенс — биіктік пен горизонталь ұзындықтың қатынасы.<br />Синус — биіктік пен көлбеу ұзындықтың қатынасы.<br />Косинус — горизонталь ұзындық пен көлбеу ұзындықтың қатынасы.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1793866553482-5a2vwgprw","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<h5>Архитектурада тригонометрия не үшін қажет?</h5>\n<p>Архитектура мен құрылыста тригонометрия ғимараттардың өлшемдерін есептеу үшін қолданылады.</p>\n<p>Мысалы:</p>\n<p>үйдің шатырын жобалау;<br />ғимаратқа пандус салу;<br />баспалдақтың көлбеулігін анықтау;<br />конструкцияның биіктігі мен ұзындығын есептеу.<br />Бұл есептерді шешуде тікбұрышты үшбұрыш пен тригонометриялық функциялар қолданылады.</p>\n<h5>2. Пандустың көлбеулігін есептеу</h5>\n<p><img src=\"{{context_path}}/content/resources/mceclip0_1.png\" width=\"542\" height=\"214\" /></p>\n<p>Пандус — ғимаратқа көтерілуге арналған көлбеу жол.</p>\n<p>Оны есептеу үшін үш өлшем қажет болуы мүмкін:</p>\n<p>h — биіктік;<br />d — горизонталь ұзындық;<br />L — пандустың көлбеу ұзындығы;<br />α — көлбеулік бұрышы.<br />Мысалы, пандустың биіктігі 1,5 м, ал горизонталь ұзындығы 6 м болсын.</p>\n<p>Көлбеулік бұрышын табу үшін тангенс формуласын қолданамыз:</p>\n<p>\\[ \\tan\\alpha=\\frac{h}{d} \\]<br />Мәндерін қоямыз:</p>\n<p>\\[ \\tan\\alpha=\\frac{1.5}{6}=0.25 \\]<br />\\[ \\alpha=\\arctan(0.25)\\approx14^\\circ \\]</p>\n<p>Демек, пандустың көлбеулік бұрышы шамамен 14°.</p>\n<h5>3. Шатырдың биіктігін есептеу</h5>\n<p><img src=\"{{context_path}}/content/resources/mceclip1_1.png\" width=\"530\" height=\"318\" /></p>\n<p>Мысалы:</p>\n<p>шатырдың горизонталь ұзындығы — 4 м;<br />көлбеулік бұрышы — 30°;<br />биіктігін табу керек.<br />Тангенс формуласын пайдаланамыз:</p>\n<p>\\[ \\tan\\alpha=\\frac{h}{d} \\]<br />Осыдан биіктік:</p>\n<p>\\[ h=d\\cdot\\tan\\alpha \\]<br />Есептейміз:</p>\n<p>\\[ h=4\\cdot\\tan30^\\circ \\]<br />\\[ h=4\\cdot0.577\\approx2.31\\text{ м} \\]<br />Жауабы: шатырдың биіктігі шамамен 2,31 м.</p>\n<h5>4. Көлбеу конструкцияның ұзындығын табу</h5>\n<p><img src=\"{{context_path}}/content/resources/mceclip2_1.png\" width=\"528\" height=\"255\" /></p>\n<p>Егер биіктік пен көлбеулік бұрышы белгілі болса, конструкцияның ұзындығын синус арқылы табуға болады:</p>\n<p>\\[ \\sin\\alpha=\\frac{h}{L} \\]<br />Осыдан:</p>\n<p>\\[ L=\\frac{h}{\\sin\\alpha} \\]<br />Мысалы, биіктік 2 м, бұрыш 30°:</p>\n<p>\\[ L=\\frac{2}{\\sin30^\\circ} =\\frac{2}{0.5}=4\\text{ м} \\]<br />Жауабы: көлбеу конструкцияның ұзындығы 4 м.</p>\n<h5>5. Есте сақтайтын негізгі формулалар</h5>\n<table border=\"1\" style=\"width: 99.9791%; height: 98.4px;\">\n<tbody>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 49.9687%; height: 32.8px;\">Не табамыз?</td>\n<td style=\"width: 49.9687%; height: 32.8px;\">Формула</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 49.9687%; height: 32.8px;\">Биіктік</td>\n<td style=\"width: 49.9687%; height: 32.8px;\">\\(h=d\\cdot\\tan\\alpha\\)</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 49.9687%; height: 32.8px;\">Горизонталь ұзындық</td>\n<td style=\"width: 49.9687%; height: 32.8px;\">\\(d=\\frac{h}{\\tan\\alpha}\\)</td>\n</tr>\n<tr>\n<td style=\"width: 49.9687%;\">Көлбеу ұзындық</td>\n<td style=\"width: 49.9687%;\">\\(L=\\frac{h}{\\sin\\alpha}\\)</td>\n</tr>\n<tr>\n<td style=\"width: 49.9687%;\">Бұрыш</td>\n<td style=\"width: 49.9687%;\">\\(\\alpha=\\arctan\\frac{h}{d}\\)</td>\n</tr>\n</tbody>\n</table>\n<h6></h6>\n<h6>Қарапайым түрде есте сақта:</h6>\n<p>Тангенс — биіктік пен горизонталь ұзындықтың қатынасы.<br />Синус — биіктік пен көлбеу ұзындықтың қатынасы.<br />Косинус — горизонталь ұзындық пен көлбеу ұзындықтың қатынасы.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mw3a5vr6-ho09z661p</odePageId>
+  <odeParentPageId>page-mw39qbfk-vfe2skyjn</odeParentPageId>
+  <pageName>Тақырып бойынша тест</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Тақырып бойынша тест</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Тақырып бойынша тест</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mw3a5vr6-ho09z661p</odePageId>
+      <odeBlockId>block-mw3a6iqa-4wte2zl9o</odeBlockId>
+      <blockName>Test</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mw3a5vr6-ho09z661p</odePageId>
+          <odeBlockId>block-mw3a6iqa-4wte2zl9o</odeBlockId>
+          <odeIdeviceId>idevice-1793867143760-ao56f3ibq</odeIdeviceId>
+          <odeIdeviceTypeName>quick-questions</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="quext-IDevice"><div class="game-evaluation-ids js-hidden" data-id="idevice-1793867143760-ao56f3ibq" data-evaluationb="false" data-evaluationid="cb7c8507-9fec-454e-8a17-6d4836f285ea"></div><div class="quext-instructions QXTP-instructions"><p>Choose the right answer</p></div><div class="quext-version js-hidden">2</div><div class="quext-feedback-game"></div><div class="quext-DataGame js-hidden">%E9%B0%F3%E1%FB%F5%FC%F3%E6%E7%E0%F3%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%C4%FB%F6%F7%FD%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%C3%E7%D7%EA%E6%B0%BE%B0%F7%FC%F6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%FB%F6%C4%FB%F6%F7%FD%B0%A8%B0%B0%BE%B0%E1%E6%F3%E0%E6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%FB%FC%E1%E6%E0%E7%F1%E6%FB%FD%FC%E1%D7%EA%F7%B0%A8%B0%B7%A1%D1%E2%B7%A1%D7%D1%FA%FD%FD%E1%F7%B7%A0%A2%E6%FA%F7%B7%A0%A2%E0%FB%F5%FA%E6%B7%A0%A2%F3%FC%E1%E5%F7%E0%B7%A1%D1%BD%E2%B7%A1%D7%B0%BE%B0%FB%FC%E1%E6%E0%E7%F1%E6%FB%FD%FC%E1%B0%A8%B0%D1%FA%FD%FD%E1%F7%B2%E6%FA%F7%B2%E0%FB%F5%FA%E6%B2%F3%FC%E1%E5%F7%E0%B2%B0%BE%B0%E1%FA%FD%E5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FD%E2%E6%FB%FD%FC%E1%C0%F3%FF%F6%FD%FC%B0%A8%E6%E0%E7%F7%BE%B0%F3%FC%E1%E5%F7%E0%E1%C0%F3%FF%F6%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%E1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%E6%E0%E7%F7%BE%B0%E6%FB%FF%F7%C1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%A1%BE%B0%E7%E1%F7%DE%FB%E4%F7%E1%B0%A8%E6%E0%E7%F7%BE%B0%FC%E7%FF%F0%F7%E0%DE%FB%E4%F7%E1%B0%A8%A1%BE%B0%FB%E6%FB%FC%F7%E0%F3%E0%EB%B0%A8%E9%B0%E1%FA%FD%E5%D1%FE%E7%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FE%E7%F7%D5%F3%FF%F7%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%D1%FE%E7%F7%B0%A8%A6%A2%BE%B0%E1%FA%FD%E5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%BE%B0%FF%F7%E1%E1%F3%F5%F7%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%EF%BE%B0%E3%E7%F7%E1%E6%FB%FD%FC%E1%D5%F3%FF%F7%B0%A8%C9%E9%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%E6%FB%FF%F7%B0%A8%A3%BE%B0%FC%E7%FF%F0%F7%E0%DD%E2%E6%FB%FD%FC%E1%B0%A8%A6%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F1%E7%E1%E6%FD%FF%C1%F1%FD%E0%F7%B0%A8%A3%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E1%FD%E7%FC%F6%C4%FB%F6%F7%FD%B0%A8%A3%BE%B0%FB%FF%F3%F5%F7%C4%FB%F6%F7%FD%B0%A8%A3%BE%B0%FB%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%F4%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%E1%FB%FE%F7%FC%E6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%E6%C1%FB%FE%F7%FC%E6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%F7%C6%F7%EA%E6%B0%A8%B0%B0%BE%B0%E3%E7%F7%EA%E6%FB%FD%FC%B0%A8%B0%u048D%u04A2%u04AF%u04A6%u04D1%u04D3%u04D0%u04D9%u0431%B2%u04A3%u04AA%u04C4%u04A8%u04D0%u04C4%u04A1%u04C4%B2%A3%BE%A0%B2%u04AE%BE%B2%u04A2%u04A9%B2%u04A1%u04AC%u04D2%u04AA%u04A5%u04AC%u04AF%u04D0%u04A2%u04A9%u04DE%B2%u0423%u04A5%u04D9%u04AF%u04A6%u04D9%u0401%u04D9%B2%A6%B2%u04AE%BC%B2%u0488%u047B%u04A9%u04A3%u04A7%u04D1%u04A9%u04C4%u04A8%B2%u04A3%u0423%u04D2%u04D9%u04DA%u04D9%u04AF%B2%u04D0%u04A2%u04A3%u04D1%B2%u043D%u04DA%u04C4%u04AF%B2%u0409%u04A2%u04AF%u04A6%u04A2%u04AB%B2%u04D0%u04D2%u04AA%u04A1%u04AC%u04AF%u04AC%u04AE%u04A7%u04D0%u04D2%u04AA%u04DD%u04A9%u04D9%u0409%B2%u04D6%u04D1%u04AF%u04A8%u04D4%u04AA%u04DD%B2%u0409%u04AC%u04A9%u04A6%u04A2%u04AF%u04D9%u04A9%u04A2%u04A6%u04D9%AD%B0%BE%B0%FD%E2%E6%FB%FD%FC%E1%B0%A8%C9%B0%u0488%u04AC%u04D3%u04AA%u04AF%u04D1%u04D3%B0%BE%B0%u04B3%u04AA%u04AF%u04D1%u04D3%B0%BE%B0%u04B0%u04A2%u04AF%u04A1%u04A7%u04AF%u04D3%B0%BE%B0%u0488%u04AC%u04D0%u04A2%u04AF%u04A1%u04A7%u04AF%u04D3%B0%CF%BE%B0%E1%FD%FE%E7%E6%FB%FD%FC%B0%A8%A0%BE%B0%FF%E1%F5%DA%FB%E6%B0%A8%B0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%E6%FB%FF%F7%B0%A8%A3%BE%B0%FC%E7%FF%F0%F7%E0%DD%E2%E6%FB%FD%FC%E1%B0%A8%A6%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F1%E7%E1%E6%FD%FF%C1%F1%FD%E0%F7%B0%A8%A3%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E1%FD%E7%FC%F6%C4%FB%F6%F7%FD%B0%A8%A3%BE%B0%FB%FF%F3%F5%F7%C4%FB%F6%F7%FD%B0%A8%A3%BE%B0%FB%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%F4%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%E1%FB%FE%F7%FC%E6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%E6%C1%FB%FE%F7%FC%E6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%F7%C6%F7%EA%E6%B0%A8%B0%B0%BE%B0%E3%E7%F7%EA%E6%FB%FD%FC%B0%A8%B0%u043C%u04AB%B2%u04DA%u04A2%u04D0%u04D9%u04D2%u04D9%u04AF%u04D9%u0431%B2%u04A1%u04AC%u04D2%u04AA%u04A5%u04AC%u04AF%u04D0%u04A2%u04A9%u04DE%B2%u0423%u04A5%u04D9%u04AF%u04A6%u04D9%u0401%u04D9%B2%A7%B2%u04AE%BE%B2%u04A8%u047B%u04A9%u04A3%u04A7%u04D1%u04A9%u04C4%u04A8%B2%u04A3%u0423%u04D2%u04D9%u04DA%u04D9%B2%A6%A7%22%BC%B2%u04BA%u04A2%u04D0%u04D9%u04D2%u04A6%u04D9%u0431%B2%u04A3%u04AA%u04C4%u04A8%u04D0%u04C4%u04A1%u04C4%B2%u0409%u04A2%u04AF%u04DA%u04A2%AD%B0%BE%B0%FD%E2%E6%FB%FD%FC%E1%B0%A8%C9%B0%A5%BE%A2%A5%B2%u04AE%B0%BE%B0%A3%A2%B2%u04AE%B0%BE%B0%A7%B2%u04AE%B0%BE%B0%A0%BE%A7%B2%u04AE%B0%CF%BE%B0%E1%FD%FE%E7%E6%FB%FD%FC%B0%A8%A0%BE%B0%FF%E1%F5%DA%FB%E6%B0%A8%B0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%E6%FB%FF%F7%B0%A8%A3%BE%B0%FC%E7%FF%F0%F7%E0%DD%E2%E6%FB%FD%FC%E1%B0%A8%A6%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F1%E7%E1%E6%FD%FF%C1%F1%FD%E0%F7%B0%A8%A3%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E1%FD%E7%FC%F6%C4%FB%F6%F7%FD%B0%A8%A3%BE%B0%FB%FF%F3%F5%F7%C4%FB%F6%F7%FD%B0%A8%A3%BE%B0%FB%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%F4%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%E1%FB%FE%F7%FC%E6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%E6%C1%FB%FE%F7%FC%E6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%F7%C6%F7%EA%E6%B0%A8%B0%B0%BE%B0%E3%E7%F7%EA%E6%FB%FD%FC%B0%A8%B0%u048D%u04A2%u04AF%u04A6%u04D1%u04D3%u04D0%u04D9%u0431%B2%u04A8%u047B%u04A9%u04A3%u04A7%u04D1%B2%u0423%u04A5%u04D9%u04AF%u04A6%u04D9%u0401%u04D9%B2%A4%B2%u04AE%BE%B2%u04A2%u04A9%B2%u04A8%u047B%u04A9%u04A3%u04A7%u04D1%u04A9%u04C4%u04A8%B2%u04A3%u0423%u04D2%u04D9%u04DA%u04D9%B2%A1%A2%22%BC%B2%u048D%u04A2%u04AF%u04A6%u04D1%u04D3%u04D0%u04D9%u0431%B2%u04A3%u04AA%u04C4%u04A8%u04D0%u04C4%u04A1%u04C4%B2%u0409%u04A2%u04AF%u04DA%u04A2%AD%B0%BE%B0%FD%E2%E6%FB%FD%FC%E1%B0%A8%C9%B0%A4%B2%u04AE%B0%BE%B0%A1%B2%u04AE%B0%BE%B0%A6%B2%u04AE%B0%BE%B0%A0%B2%u04AE%B0%CF%BE%B0%E1%FD%FE%E7%E6%FB%FD%FC%B0%A8%A3%BE%B0%FF%E1%F5%DA%FB%E6%B0%A8%B0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%E6%FB%FF%F7%B0%A8%A3%BE%B0%FC%E7%FF%F0%F7%E0%DD%E2%E6%FB%FD%FC%E1%B0%A8%A6%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F1%E7%E1%E6%FD%FF%C1%F1%FD%E0%F7%B0%A8%A3%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E1%FD%E7%FC%F6%C4%FB%F6%F7%FD%B0%A8%A3%BE%B0%FB%FF%F3%F5%F7%C4%FB%F6%F7%FD%B0%A8%A3%BE%B0%FB%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%F4%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%E1%FB%FE%F7%FC%E6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%E6%C1%FB%FE%F7%FC%E6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%F7%C6%F7%EA%E6%B0%A8%B0%B0%BE%B0%E3%E7%F7%EA%E6%FB%FD%FC%B0%A8%B0%u048D%u04A2%u04AF%u04A6%u04D1%u04D3%u04D0%u04D9%u0431%B2%u04A3%u04AA%u04C4%u04A8%u04D0%u04C4%u04A1%u04C4%B2%A0%B2%u04AE%BE%B2%u04A8%u047B%u04A9%u04A3%u04A7%u04D1%u04A9%u04C4%u04A8%B2%u04A3%u0423%u04D2%u04D9%u04DA%u04D9%B2%A1%A2%22%BC%B2%u0488%u047B%u04A9%u04A3%u04A7%u04D1%B2%u0423%u04A5%u04D9%u04AF%u04A6%u04D9%u0401%u04D9%B2%u0409%u04A2%u04AF%u04DA%u04A2%AD%B0%BE%B0%FD%E2%E6%FB%FD%FC%E1%B0%A8%C9%B0%A0%B2%u04AE%B0%BE%B0%A1%B2%u04AE%B0%BE%B0%A7%B2%u04AE%B0%BE%B0%A6%B2%u04AE%B0%CF%BE%B0%E1%FD%FE%E7%E6%FB%FD%FC%B0%A8%A1%BE%B0%FF%E1%F5%DA%FB%E6%B0%A8%B0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%E6%FB%FF%F7%B0%A8%A3%BE%B0%FC%E7%FF%F0%F7%E0%DD%E2%E6%FB%FD%FC%E1%B0%A8%A0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F1%E7%E1%E6%FD%FF%C1%F1%FD%E0%F7%B0%A8%A3%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E1%FD%E7%FC%F6%C4%FB%F6%F7%FD%B0%A8%A3%BE%B0%FB%FF%F3%F5%F7%C4%FB%F6%F7%FD%B0%A8%A3%BE%B0%FB%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%F4%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%E1%FB%FE%F7%FC%E6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%E6%C1%FB%FE%F7%FC%E6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%F7%C6%F7%EA%E6%B0%A8%B0%B0%BE%B0%E3%E7%F7%EA%E6%FB%FD%FC%B0%A8%B0%u0487%u04A1%u04A7%u04D2%B2%u04AD%u04A2%u04AF%u04A6%u04D1%u04D3%u04D0%u04D9%u0431%B2%u04A3%u04AA%u04C4%u04A8%u04D0%u04C4%u04A1%u04C4%B2%u047B%u04A5%u04A1%u04A7%u04D2%u04AE%u04A7%u04D3%u04A7%BE%B2%u04A1%u04AC%u04D2%u04AA%u04A5%u04AC%u04AF%u04D0%u04A2%u04A9%u04DE%B2%u0423%u04A5%u04D9%u04AF%u04A6%u04D9%u0401%u04D9%B2%u04A2%u04D2%u04D0%u0409%u04A2%u04AF%B2%u04D3%u04A2%u04AB%u04D9%u04AF%B2%u04AC%u04AF%u04D9%u0431%B2%u04A8%u047B%u04A9%u04A3%u04A7%u04D1%u04A9%u04C4%u04A8%B2%u04A3%u0423%u04D2%u04D9%u04DA%u04D9%B2%u04A2%u04A5%u04A2%u04DD%u04A6%u04D9%BC%B0%BE%B0%FD%E2%E6%FB%FD%FC%E1%B0%A8%C9%B0%u0486%u0423%u04D2%u04D9%u04D3%B0%BE%B0%u0483%u0423%u04D2%u04D9%u04D3%B0%BE%B0%B0%BE%B0%B0%CF%BE%B0%E1%FD%FE%E7%E6%FB%FD%FC%B0%A8%A2%BE%B0%FF%E1%F5%DA%FB%E6%B0%A8%B0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%B0%A8%B0%B0%EF%CF%BE%B0%FB%E1%C1%F1%FD%E0%FF%B0%A8%A2%BE%B0%E6%F7%EA%E6%D0%E7%E6%E6%FD%FC%C1%F1%FD%E0%FF%B0%A8%B0%C1%F3%E4%F7%B2%E1%F1%FD%E0%F7%B0%BE%B0%E0%F7%E2%F7%F3%E6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%E6%E0%E7%F7%BE%B0%E5%F7%FB%F5%FA%E6%F7%F6%B0%A8%A3%A2%A2%BE%B0%E6%FB%E6%FE%F7%B0%A8%B0%B0%BE%B0%F1%E7%E1%E6%FD%FF%C1%F1%FD%E0%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E6%F7%EA%E6%D3%F4%E6%F7%E0%B0%A8%B0%B0%BE%B0%E6%F7%EA%E6%D4%F7%F7%F6%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%F5%F3%FF%F7%DF%FD%F6%F7%B0%A8%A3%BE%B0%F4%F7%F7%F6%D0%F3%F1%F9%B0%A8%F4%F3%FE%E1%F7%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%D4%D0%B0%A8%A3%A2%A2%BE%B0%E4%F7%E0%E1%FB%FD%FC%B0%A8%A0%BE%B0%F1%E7%E1%E6%FD%FF%DF%F7%E1%E1%F3%F5%F7%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%A3%A2%A2%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%DB%D6%B0%A8%B0%F1%F0%A5%F1%AA%A7%A2%A5%BF%AB%F4%F7%F1%BF%A6%A7%A6%F7%BF%AA%F3%A3%A5%BF%A4%F6%A6%AA%A1%A4%F4%A0%AA%A7%F7%F3%B0%BE%B0%E2%F3%E1%E1%C1%F1%FD%E0%F7%DF%FD%F6%F7%B0%A8%B0%F5%FE%FD%F0%F3%FE%B0%BE%B0%E2%F3%E1%E1%C1%F1%FD%E0%F7%D1%E7%E1%E6%FD%FF%B0%A8%A7%BE%B0%F5%FE%FD%F0%F3%FE%C6%FB%FF%F7%B0%A8%A2%BE%B0%FB%F6%B0%A8%B0%FB%F6%F7%E4%FB%F1%F7%BF%A3%A5%AB%A1%AA%A4%A5%A3%A6%A1%A5%A4%A2%BF%F3%FD%A7%A4%F4%A1%FB%F0%E3%B0%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%C1%E6%F3%E0%E6%D5%F3%FF%F7%B0%A8%B0%D1%FE%FB%F1%F9%B2%FA%F7%E0%F7%B2%E6%FD%B2%E1%E6%F3%E0%E6%B0%BE%B0%FF%E1%F5%C1%E7%F0%FF%FB%E6%B0%A8%B0%C1%E7%F0%FF%FB%E6%B0%BE%B0%FF%E1%F5%D1%FE%E7%F7%B0%A8%B0%D1%FD%FD%FE%B3%B2%C6%FA%F7%B2%F1%FE%E7%F7%B2%FB%E1%A8%B0%BE%B0%FF%E1%F5%DC%F7%E5%D5%F3%FF%F7%B0%A8%B0%D1%FE%FB%F1%F9%B2%FA%F7%E0%F7%B2%F4%FD%E0%B2%F3%B2%FC%F7%E5%B2%F5%F3%FF%F7%B0%BE%B0%FF%E1%F5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%D3%F1%F1%F7%E1%E1%B2%F1%FD%F6%F7%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%DE%FD%FD%F9%FB%FC%F5%B0%A8%B0%D1%FD%FD%FE%B3%B2%C6%FA%F7%B2%FB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B2%EB%FD%E7%B2%E5%F7%E0%F7%B2%FE%FD%FD%F9%FB%FC%F5%B2%F4%FD%E0%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%E6%F3%E0%E6%B0%A8%B0%D1%FE%FB%F1%F9%B2%FA%F7%E0%F7%B2%E6%FD%B2%E2%FE%F3%EB%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%E1%B0%A8%B0%D7%E0%E0%FD%E0%E1%B0%BE%B0%FF%E1%F5%DA%FB%E6%E1%B0%A8%B0%DA%FB%E6%E1%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C1%F1%FD%E0%F7%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C5%F7%FB%F5%FA%E6%B0%BE%B0%FF%E1%F5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%B0%DF%FB%FC%FB%FF%FB%E8%F7%B0%BE%B0%FF%E1%F5%DF%F3%EA%FB%FF%FB%E8%F7%B0%A8%B0%DF%F3%EA%FB%FF%FB%E8%F7%B0%BE%B0%FF%E1%F5%C6%FB%FF%F7%B0%A8%B0%C6%FB%FF%F7%B2%E2%F7%E0%B2%E3%E7%F7%E1%E6%FB%FD%FC%B0%BE%B0%FF%E1%F5%DE%FB%E4%F7%B0%A8%B0%DE%FB%F4%F7%B0%BE%B0%FF%E1%F5%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%D4%E7%FE%FE%B2%C1%F1%E0%F7%F7%FC%B0%BE%B0%FF%E1%F5%D7%EA%FB%E6%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%D7%EA%FB%E6%B2%D4%E7%FE%FE%B2%C1%F1%E0%F7%F7%FC%B0%BE%B0%FF%E1%F5%DC%E7%FF%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B0%DC%E7%FF%F0%F7%E0%B2%FD%F4%B2%E3%E7%F7%E1%E6%FB%FD%FC%E1%B0%BE%B0%FF%E1%F5%DC%FD%DB%FF%F3%F5%F7%B0%A8%B0%DC%FD%B2%E2%FB%F1%E6%E7%E0%F7%B2%E3%E7%F7%E1%E6%FB%FD%FC%B0%BE%B0%FF%E1%F5%D1%FD%FD%FE%B0%A8%B0%D1%FD%FD%FE%B3%B0%BE%B0%FF%E1%F5%DE%FD%E1%F7%C6%B0%A8%B0%CB%FD%E7%B2%FE%FD%E1%E6%B2%A1%A1%A2%B2%E2%FD%FB%FC%E6%E1%B0%BE%B0%FF%E1%F5%DE%FD%E1%F7%DE%FB%E4%F7%B0%A8%B0%CB%FD%E7%B2%FE%FD%E1%E6%B2%FD%FC%F7%B2%FE%FB%F4%F7%B0%BE%B0%FF%E1%F5%DE%FD%E1%E6%DE%FB%E4%F7%E1%B0%A8%B0%CB%FD%E7%B2%FE%FD%E1%E6%B2%F3%FE%FE%B2%EB%FD%E7%E0%B2%FE%FB%E4%F7%E1%B3%B0%BE%B0%FF%E1%F5%D3%FE%FE%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B0%C3%E7%F7%E1%E6%FB%FD%FC%E1%B2%F1%FD%FF%E2%FE%F7%E6%F7%F6%B3%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F7%E1%B0%A8%B0%C0%FB%F5%FA%E6%B3%B2%EE%B2%D7%EA%F1%F7%FE%FE%F7%FC%E6%B3%B2%EE%B2%D5%E0%F7%F3%E6%B3%B2%EE%B2%C4%F7%E0%EB%B2%F5%FD%FD%F6%B3%B2%EE%B2%C2%F7%E0%F4%F7%F1%E6%B3%B0%BE%B0%FF%E1%F5%D4%F3%FB%FE%E7%E0%F7%E1%B0%A8%B0%DB%E6%B2%E5%F3%E1%B2%FC%FD%E6%B2%E6%FA%F3%E6%B3%B2%EE%B2%DB%FC%F1%FD%E0%E0%F7%F1%E6%B3%B2%EE%B2%DC%FD%E6%B2%F1%FD%E0%E0%F7%F1%E6%B3%B2%EE%B2%C1%FD%E0%E0%EB%B3%B2%EE%B2%D7%E0%E0%FD%E0%B3%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%C1%F1%FD%E0%FF%B0%A8%B0%C6%FA%F7%B2%E1%F1%FD%E0%F7%B2%F1%F3%FC%B5%E6%B2%F0%F7%B2%E1%F3%E4%F7%F6%B2%F0%F7%F1%F3%E7%E1%F7%B2%E6%FA%FB%E1%B2%E2%F3%F5%F7%B2%FB%E1%B2%FC%FD%E6%B2%E2%F3%E0%E6%B2%FD%F4%B2%F3%B2%C1%D1%DD%C0%DF%B2%E2%F3%F1%F9%F3%F5%F7%BC%B0%BE%B0%FF%E1%F5%C3%E7%F7%E1%E6%FB%FD%FC%B0%A8%B0%C3%E7%F7%E1%E6%FB%FD%FC%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%C1%F1%FD%E0%F7%B0%A8%B0%CB%FD%E7%B2%F1%F3%FC%B2%FD%FC%FE%EB%B2%E1%F3%E4%F7%B2%E6%FA%F7%B2%E1%F1%FD%E0%F7%B2%FD%FC%F1%F7%B3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%B0%A8%B0%CB%FD%E7%B2%F1%F3%FC%B2%FD%FC%FE%EB%B2%E1%F3%E4%F7%B2%FD%FC%F1%F7%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%A8%B0%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%BE%B0%FF%E1%F5%D3%E7%E6%FA%FD%E0%B0%A8%B0%D3%E7%E6%FA%FD%E0%E1%FA%FB%E2%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%CB%FD%E7%E0%B2%E1%F1%FD%E0%F7%B2%E5%FB%FE%FE%B2%F0%F7%B2%E1%F3%E4%F7%F6%B2%F3%F4%E6%F7%E0%B2%F7%F3%F1%FA%B2%E3%E7%F7%E1%E6%FB%FD%FC%BC%B2%CB%FD%E7%B2%F1%F3%FC%B2%FD%FC%FE%EB%B2%E2%FE%F3%EB%B2%FD%FC%F1%F7%BC%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%CB%FD%E7%E0%B2%E1%F1%FD%E0%F7%B2%E5%FB%FE%FE%B2%F0%F7%B2%F3%E7%E6%FD%FF%F3%E6%FB%F1%F3%FE%FE%EB%B2%E1%F3%E4%F7%F6%B2%F3%F4%E6%F7%E0%B2%F7%F3%F1%FA%B2%E3%E7%F7%E1%E6%FB%FD%FC%BC%B0%BE%B0%FF%E1%F5%CB%FD%E7%C1%F1%FD%E0%F7%B0%A8%B0%CB%FD%E7%E0%B2%E1%F1%FD%E0%F7%B0%BE%B0%FF%E1%F5%C1%F7%E4%F7%E0%F3%FE%C1%F1%FD%E0%F7%B0%A8%B0%CB%FD%E7%B2%F1%F3%FC%B2%E1%F3%E4%F7%B2%E6%FA%F7%B2%E1%F1%FD%E0%F7%B2%F3%E1%B2%FF%F3%FC%EB%B2%E6%FB%FF%F7%E1%B2%F3%E1%B2%EB%FD%E7%B2%E5%F3%FC%E6%B0%BE%B0%FF%E1%F5%CB%FD%E7%DE%F3%E1%E6%C1%F1%FD%E0%F7%B0%A8%B0%C6%FA%F7%B2%FE%F3%E1%E6%B2%E1%F1%FD%E0%F7%B2%E1%F3%E4%F7%F6%B2%FB%E1%B0%BE%B0%FF%E1%F5%D3%F1%E6%FB%E6%EB%D1%FD%FF%E2%FE%EB%B0%A8%B0%CB%FD%E7%B2%FA%F3%E4%F7%B2%F3%FE%E0%F7%F3%F6%EB%B2%F6%FD%FC%F7%B2%E6%FA%FB%E1%B2%F3%F1%E6%FB%E4%FB%E6%EB%BC%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%F7%E4%F7%E0%F3%FE%C6%FB%FF%F7%E1%B0%A8%B0%CB%FD%E7%B2%F1%F3%FC%B2%F6%FD%B2%E6%FA%FB%E1%B2%F3%F1%E6%FB%E4%FB%E6%EB%B2%F3%E1%B2%FF%F3%FC%EB%B2%E6%FB%FF%F7%E1%B2%F3%E1%B2%EB%FD%E7%B2%E5%F3%FC%E6%B0%BE%B0%FF%E1%F5%C6%E0%EB%D3%F5%F3%FB%FC%B0%A8%B0%CB%FD%E7%B2%FC%F7%F7%F6%B2%F3%E6%B2%FE%F7%F3%E1%E6%B2%B7%E1%B7%B2%FD%F4%B2%F1%FD%E0%E0%F7%F1%E6%B2%F3%FC%E1%E5%F7%E0%E1%B2%E6%FD%B2%F5%F7%E6%B2%E6%FA%F7%B2%FB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%BC%B2%C2%FE%F7%F3%E1%F7%B2%E6%E0%EB%B2%F3%F5%F3%FB%FC%BC%B0%BE%B0%FF%E1%F5%C4%FB%F6%F7%FD%DB%FC%E6%E0%FD%B0%A8%B0%C4%FB%F6%F7%FD%B2%DB%FC%E6%E0%FD%B0%BE%B0%FF%E1%F5%D1%FE%FD%E1%F7%B0%A8%B0%D1%FE%FD%E1%F7%B0%BE%B0%FF%E1%F5%DD%E2%E6%FB%FD%FC%B0%A8%B0%DD%E2%E6%FB%FD%FC%B0%BE%B0%FF%E1%F5%C7%E1%F7%D4%E7%FE%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%A8%B0%F3%FC%F6%B2%FB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B2%E6%FA%F3%E6%B2%E5%FB%FE%FE%B2%F0%F7%B2%E4%F7%E0%EB%B2%E7%E1%F7%F4%E7%FE%B0%BE%B0%FF%E1%F5%DE%FD%F3%F6%FB%FC%F5%B0%A8%B0%DE%FD%F3%F6%FB%FC%F5%BC%B2%C2%FE%F7%F3%E1%F7%B2%E5%F3%FB%E6%BC%BC%BC%B0%BE%B0%FF%E1%F5%C2%FD%FB%FC%E6%E1%B0%A8%B0%E2%FD%FB%FC%E6%E1%B0%BE%B0%FF%E1%F5%D3%E7%F6%FB%FD%B0%A8%B0%D3%E7%F6%FB%FD%B0%BE%B0%FF%E1%F5%D7%FC%F6%D5%F3%FF%F7%C1%F1%FD%E0%F7%B0%A8%B0%C2%FE%F7%F3%E1%F7%B2%E1%E6%F3%E0%E6%B2%E2%FE%F3%EB%FB%FC%F5%B2%F4%FB%E0%E1%E6%BC%BC%BC%B0%BE%B0%FF%E1%F5%C7%FC%F1%FD%FF%E2%FE%F7%E6%F7%F6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%DB%FC%F1%FD%FF%E2%FE%F7%E6%F7%B2%F3%F1%E6%FB%E4%FB%E6%EB%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%E6%EB%A8%B2%C2%F3%E1%E1%F7%F6%BC%B2%C1%F1%FD%E0%F7%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C7%FC%E1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%E6%EB%A8%B2%DC%FD%E6%B2%E2%F3%E1%E1%F7%F6%BC%B2%C1%F1%FD%E0%F7%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C2%F3%E1%E1%C1%F1%FD%E0%F7%B0%A8%B0%DF%FB%FC%FB%FF%E7%FF%B2%E1%F1%FD%E0%F7%B2%FC%F7%F7%F6%F7%F6%B2%E6%FD%B2%E2%F3%E1%E1%B2%E6%FA%FB%E1%B2%F3%F1%E6%FB%E4%FB%E6%EB%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%C3%E7%FB%F1%F9%B2%E3%E7%F7%E1%E6%FB%FD%FC%E1%B0%EF%EF</div><div class="quext-bns js-hidden">Your browser is not compatible with this tool.</div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mw3ae04r-28ser4e4c</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Колесо обозрения</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Колесо обозрения</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Колесо обозрения</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mw3ag7z2-hlmcgc1g6</odePageId>
+  <odeParentPageId>page-mw3ae04r-28ser4e4c</odeParentPageId>
+  <pageName>Аттракциондағы шолу дөңгелегі (Колесо обозрения)</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Аттракциондағы шолу дөңгелегі (Колесо обозрения)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Аттракциондағы шолу дөңгелегі (Колесо обозрения)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mw3ag7z2-hlmcgc1g6</odePageId>
+      <odeBlockId>block-mw3ai4gt-7bv0jz2vz</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mw3ag7z2-hlmcgc1g6</odePageId>
+          <odeBlockId>block-mw3ai4gt-7bv0jz2vz</odeBlockId>
+          <odeIdeviceId>idevice-1793867685148-ku00jlgeu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Синусоида және периодтық қозғалыс. Кабина қозғалысының графигі.</p>
+<h5>1. Шолу дөңгелегі қалай жұмыс істейді?</h5>
+<p><img src="{{context_path}}/content/resources/mceclip0_2.png" /></p>
+<p>Шолу дөңгелегі — кабиналары шеңбер бойымен айналатын аттракцион. Әр кабина белгілі бір уақыт ішінде толық айналым жасап, бастапқы орнына қайта келеді.</p>
+<p>Математикада бұл қозғалыс периодтық қозғалыс деп аталады.</p>
+<p>Мысалы:</p>
+<p>кабина төменгі нүктеден қозғалады;<br />біртіндеп жоғары көтеріледі;<br />ең жоғарғы нүктеге жетеді;<br />төмен қарай қозғалады;<br />бастапқы орнына қайта оралады.</p>
+<h5>2. Периодтық қозғалыс дегеніміз не?</h5>
+<p>Периодтық қозғалыс — белгілі бір уақыт өткен сайын қайталанып отыратын қозғалыс.</p>
+<p>Негізгі ұғымдар:</p>
+<p>Период (T) — бір толық айналымға кеткен уақыт.<br />Амплитуда (R) — дөңгелектің радиусы.<br />Биіктік (h) — кабинаның жерден немесе таңдалған бастапқы деңгейден биіктігі.<br />Жиілік — бір секундтағы айналым саны.<br />Мысалы, шолу дөңгелегі бір толық айналымды 40 секундта жасаса, оның периоды:</p>
+<p style="text-align: center;">\[ T=40\text{ секунд} \]</p>
+<h5 style="text-align: left;">3. Синусоида дегеніміз не?</h5>
+<p><img src="{{context_path}}/content/resources/mceclip1_2.png" /></p>
+<p>Синусоида - жоғары және төмен толқын тәрізді өзгеретін математикалық график.</p>
+<p>Шолу дөңгелегіндегі кабинаның биіктігі уақытқа байланысты өзгеріп отырады. Осы өзгерісті синусоиданың көмегімен көрсетуге болады.</p>
+<p>Егер кабина ең төменгі нүктеден басталса, оның биіктігін мына формуламен есептейміз:</p>
+<p style="text-align: center;">\[ \boxed{h(t)=H_0+R(1-\cos(\frac{2\pi t}{T}))} \]</p>
+<p>Мұндағы:</p>
+<h5>\(H_0\) — дөңгелектің төменгі нүктесінің жерден биіктігі;<br />\(R\) — дөңгелектің радиусы;<br />\(t\) — уақыт;<br />\(T\) — бір толық айналым уақыты.<br />4. Практикалық мысал<br />Шолу дөңгелегінің радиусы 10 м. Төменгі нүктесі жерден 2 м биіктікте. Бір толық айналым уақыты — 40 секунд.</h5>
+<p>Кабинаның 10 секундтан кейінгі биіктігін табайық.</p>
+<p style="text-align: center;">\[ h(10)=2+10(1-\cos(\frac{2\pi\cdot10}{40})) \]<br />\[ h(10)=2+10(1-\cos90^\circ) \]<br />\[ h(10)=2+10=12\text{ м} \]</p>
+<h5>5. Кабина қозғалысының графигі<br />Бұл графикте уақыт артқан сайын кабинаның биіктігі қалай өзгеретінін көреміз.</h5>
+<p>Графиктен байқаймыз:</p>
+<p>0 секундта кабина төменгі нүктеде;<br />10 секундта орта деңгейге көтеріледі;<br />20 секундта ең жоғарғы нүктеге жетеді;<br />30 секундта төмендейді;<br />40 секундта бастапқы орнына келеді</p>
+<h5>6. Оқушыға арналған тест</h5>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1793867685148-ku00jlgeu","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<p>Синусоида және периодтық қозғалыс. Кабина қозғалысының графигі.</p>\n<h5>1. Шолу дөңгелегі қалай жұмыс істейді?</h5>\n<p><img src=\"{{context_path}}/content/resources/mceclip0_2.png\" /></p>\n<p>Шолу дөңгелегі — кабиналары шеңбер бойымен айналатын аттракцион. Әр кабина белгілі бір уақыт ішінде толық айналым жасап, бастапқы орнына қайта келеді.</p>\n<p>Математикада бұл қозғалыс периодтық қозғалыс деп аталады.</p>\n<p>Мысалы:</p>\n<p>кабина төменгі нүктеден қозғалады;<br />біртіндеп жоғары көтеріледі;<br />ең жоғарғы нүктеге жетеді;<br />төмен қарай қозғалады;<br />бастапқы орнына қайта оралады.</p>\n<h5>2. Периодтық қозғалыс дегеніміз не?</h5>\n<p>Периодтық қозғалыс — белгілі бір уақыт өткен сайын қайталанып отыратын қозғалыс.</p>\n<p>Негізгі ұғымдар:</p>\n<p>Период (T) — бір толық айналымға кеткен уақыт.<br />Амплитуда (R) — дөңгелектің радиусы.<br />Биіктік (h) — кабинаның жерден немесе таңдалған бастапқы деңгейден биіктігі.<br />Жиілік — бір секундтағы айналым саны.<br />Мысалы, шолу дөңгелегі бір толық айналымды 40 секундта жасаса, оның периоды:</p>\n<p style=\"text-align: center;\">\\[ T=40\\text{ секунд} \\]</p>\n<h5 style=\"text-align: left;\">3. Синусоида дегеніміз не?</h5>\n<p><img src=\"{{context_path}}/content/resources/mceclip1_2.png\" /></p>\n<p>Синусоида - жоғары және төмен толқын тәрізді өзгеретін математикалық график.</p>\n<p>Шолу дөңгелегіндегі кабинаның биіктігі уақытқа байланысты өзгеріп отырады. Осы өзгерісті синусоиданың көмегімен көрсетуге болады.</p>\n<p>Егер кабина ең төменгі нүктеден басталса, оның биіктігін мына формуламен есептейміз:</p>\n<p style=\"text-align: center;\">\\[ \\boxed{h(t)=H_0+R(1-\\cos(\\frac{2\\pi t}{T}))} \\]</p>\n<p>Мұндағы:</p>\n<h5>\\(H_0\\) — дөңгелектің төменгі нүктесінің жерден биіктігі;<br />\\(R\\) — дөңгелектің радиусы;<br />\\(t\\) — уақыт;<br />\\(T\\) — бір толық айналым уақыты.<br />4. Практикалық мысал<br />Шолу дөңгелегінің радиусы 10 м. Төменгі нүктесі жерден 2 м биіктікте. Бір толық айналым уақыты — 40 секунд.</h5>\n<p>Кабинаның 10 секундтан кейінгі биіктігін табайық.</p>\n<p style=\"text-align: center;\">\\[ h(10)=2+10(1-\\cos(\\frac{2\\pi\\cdot10}{40})) \\]<br />\\[ h(10)=2+10(1-\\cos90^\\circ) \\]<br />\\[ h(10)=2+10=12\\text{ м} \\]</p>\n<h5>5. Кабина қозғалысының графигі<br />Бұл графикте уақыт артқан сайын кабинаның биіктігі қалай өзгеретінін көреміз.</h5>\n<p>Графиктен байқаймыз:</p>\n<p>0 секундта кабина төменгі нүктеде;<br />10 секундта орта деңгейге көтеріледі;<br />20 секундта ең жоғарғы нүктеге жетеді;<br />30 секундта төмендейді;<br />40 секундта бастапқы орнына келеді</p>\n<h5>6. Оқушыға арналған тест</h5>\n<p></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mw3ag7z2-hlmcgc1g6</odePageId>
+      <odeBlockId>block-mwqjqu5a-iattex6hv</odeBlockId>
+      <blockName>A-Z quiz</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mw3ag7z2-hlmcgc1g6</odePageId>
+          <odeBlockId>block-mwqjqu5a-iattex6hv</odeBlockId>
+          <odeIdeviceId>idevice-1795273930269-j4esut7v6</odeIdeviceId>
+          <odeIdeviceTypeName>az-quiz-game</odeIdeviceTypeName>
+          <htmlView><![CDATA[]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mw3ag7z2-hlmcgc1g6</odePageId>
+      <odeBlockId>block-mwqjrdj8-fu9rge6me</odeBlockId>
+      <blockName>Form</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mw3ag7z2-hlmcgc1g6</odePageId>
+          <odeBlockId>block-mwqjrdj8-fu9rge6me</odeBlockId>
+          <odeIdeviceId>idevice-1795273955395-ra8iewzls</odeIdeviceId>
+          <odeIdeviceTypeName>form</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-form-container">
+  <div class="game-evaluation-ids js-hidden" data-id="idevice-1795273955395-ra8iewzls" data-evaluationb="false" data-evaluationid="f15c17a0-40d8-487f-b22b-dbd53a37de1f"></div>
+            <div id="frmMainContainer-idevice-1795273955395-ra8iewzls" class="form-IDevice" data-id="idevice-1795273955395-ra8iewzls">
+                <div class="form-Data js-hidden">{}</div>
+                <div class="form-instructions"><p>Complete the questions in the following quiz</p></div>
+                <div class="FRMP-GameScoreBoard" style="display:none;">
+                    <div>
+                        <strong><span class="sr-av">Time per question:</span></strong>
+                        <span id="frmPTime-idevice-1795273955395-ra8iewzls">00:00</span>
+                    </div>
+                </div>
+                <div class="FRMP-StartGame" id="frmStartGameDiv-idevice-1795273955395-ra8iewzls" style="display:none;">
+                      <button  id="frmStartGame-idevice-1795273955395-ra8iewzls" type="button" class="btn btn-primary">Click here to start</button>
+                </div>
+                <div class="form-body" id="frmBody-idevice-1795273955395-ra8iewzls" style="display:block;">
+                    <div class="FRMP-Questions">
+                        <div id="form-questions-idevice-1795273955395-ra8iewzls" > </div>
+                        <div id="frmCover-idevice-1795273955395-ra8iewzls" class="FRMP-Cover"> </div>
+                    </div>
+                    <div id="resultsContainer-idevice-1795273955395-ra8iewzls" class="form-results-container inline">
+                        <div id="form-score-idevice-1795273955395-ra8iewzls" class="score-text">Score.</div>
+                        <div id="form-result-test-idevice-1795273955395-ra8iewzls" class="score-text phrase-score"></div>
+                    </div>
+                    <div class="form-buttons-container inline">
+                        <input id="form-button-check-idevice-1795273955395-ra8iewzls" class="btn btn-primary" type="button" value="Check"
+                            data-id="idevice-1795273955395-ra8iewzls" />
+                        <input id="form-button-reset-idevice-1795273955395-ra8iewzls" type="button" value="Reset"
+                            data-id="idevice-1795273955395-ra8iewzls" class="btn btn-primary"  style="display:none" />
+                        <input id="form-button-show-answers-idevice-1795273955395-ra8iewzls" class="btn btn-primary" type="button" value="Show answers"
+                            data-id="idevice-1795273955395-ra8iewzls" style="display: " />
+
+                    </div>
+                </div>
+                <div class="Games-BottonContainer d-flex align-items-center justify-content-end mx-auto p-0 w-100"></div>
+                
+            </div>
+            <div class="questionsMedia" style="display:none"></div>
+            
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795273955395-ra8iewzls","evaluation":false,"evaluationID":"f15c17a0-40d8-487f-b22b-dbd53a37de1f","passScoreMode":"global","passScoreCustom":5,"repeatActivity":true,"isScorm":0,"textButtonScorm":"Save score","weighted":100,"msgs":{"msgScoreScorm":"The score can't be saved because this page is not part of a SCORM package.","msgYouScore":"You scores is","msgEndGameScore":"Please start the game before saving your score.","msgScore":"Score","msgWeight":"Weight","msgYouLastScore":"The last score saved is","msgOnlySaveScore":"You can only save the score once!","msgOnlySave":"You can only save once","msgOnlySaveAuto":"Your score will be saved after each question. You can only play once.","msgSaveAuto":"Your score will be automatically saved after each question.","msgSeveralScore":"You can save the score as many times as you want","msgPlaySeveralTimes":"You can do this activity as many times as you want","msgActityComply":"You have already done this activity.","msgUncompletedActivity":"Incomplete activity","msgSuccessfulActivity":"Activity: Passed. Score: %s","msgUnsuccessfulActivity":"Activity: Not passed. Score: %s","msgPassScore":"Minimum score needed to pass this activity: %s","msgTypeGame":"Form","msgStartGame":"Click here to start","msgTime":"Time per question","msgSaveScore":"Save score","msgResult":"Result","msgCheck":"Check","msgReset":"Reset","msgShowAnswers":"Show answers","msgTestResultPass":"Congratulations! You passed the test","msgTestResultNotPass":"Sorry. You failed the test","msgTrueFalseHelp":"Select whether the statement is true or false","msgDropdownHelp":"Choose the correct answer among the options proposed","msgFillHelp":"Fill in the blanks with the appropriate word","msgSingleSelectionHelp":"Multiple choice with only one correct answer","msgMultipleSelectionHelp":"Multiple choice with multiple corrects answers","msgPlayStart":"Click here to start","msgTrue":"True","msgFalse":"False","msgNext":"Next","msgPrevious":"Previous","msgSuggestion":"Suggestion","msgOk":"Correct","msgKO":"Incorrect","msgHide":"Hide"},"id":"idevice-1795273955395-ra8iewzls","questionsRandom":false,"percentageQuestions":"100","time":"0","eXeFormInstructions":"<p>Complete the questions in the following quiz</p>","questionsData":[{"id":"1795274032924-V9VBE","activityType":"true-false","baseText":"<p>Шолу дөңгелегінің бір толық айналым жасауына кеткен уақыт период деп аталады ма?</p>","feedbackRight":"","feedbackWrong":"","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0}],"addBtnAnswers":true,"eXeIdeviceTextAfter":"","showSlider":false}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mw3ag7z2-hlmcgc1g6</odePageId>
+      <odeBlockId>block-mwqjuf75-g5u57s82o</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mw3ag7z2-hlmcgc1g6</odePageId>
+          <odeBlockId>block-mwqjuf75-g5u57s82o</odeBlockId>
+          <odeIdeviceId>idevice-1795274097520-okbmwywbj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h5>7. Шығармашылық жоба</h5>
+<p>Тапсырма: «Өз шолу дөңгелегіңді жобала!»</p>
+<p><img src="{{context_path}}/content/resources/mceclip0_3.png" /></p>
+<p>Жобаға қойылатын талаптар:</p>
+<p>Дөңгелектің радиусын таңдау.<br />Бір толық айналым уақытын белгілеу.<br />Кабинаның әр уақыттағы биіктігін есептеу.<br />Синусоида графигін салу.<br />Дөңгелектің сызбасын жасап, математикалық түсіндірме беру.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795274097520-okbmwywbj","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<h5>7. Шығармашылық жоба</h5>\n<p>Тапсырма: «Өз шолу дөңгелегіңді жобала!»</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip0_3.png\" /></p>\n<p>Жобаға қойылатын талаптар:</p>\n<p>Дөңгелектің радиусын таңдау.<br />Бір толық айналым уақытын белгілеу.<br />Кабинаның әр уақыттағы биіктігін есептеу.<br />Синусоида графигін салу.<br />Дөңгелектің сызбасын жасап, математикалық түсіндірме беру.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mw3ag7z2-hlmcgc1g6</odePageId>
+      <odeBlockId>block-mwqk0lab-mh92pd8se</odeBlockId>
+      <blockName>GeoGebra activity</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mw3ag7z2-hlmcgc1g6</odePageId>
+          <odeBlockId>block-mwqk0lab-mh92pd8se</odeBlockId>
+          <odeIdeviceId>idevice-1795274385345-yly9v3c59</odeIdeviceId>
+          <odeIdeviceTypeName>geogebra-activity</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="auto-geogebra auto-geogebra-zvakjkre auto-geogebra-width-1536 auto-geogebra-height-683 enableShiftDragZoom auto-geogebra-scale-100 auto-geogebra-evaluation-id-0 auto-geogebra-ideviceid-idevice-1795274385345-yly9v3c59 auto-geogebra-weight-100"><div class="game-evaluation-ids js-hidden" data-id="idevice-1795274385345-yly9v3c59" data-evaluationb="false" data-evaluationid="0"></div><p><a href="https://www.geogebra.org/m/zvakjkre" target="_blank">https://www.geogebra.org/m/zvakjkre (New Window)</a></p><div class="auto-geogebra-author js-hidden">%u0416%u0430%u043D%u0431%u043E%u043B%u0430%u0442%20%u041D%u0443%u0440%u0442%u0430%u0439%u0443%u043B%u044B,https%3A//ggbm.at/zvakjkre,%u0441%u0438%u043D%u0443%u0441%u043E%u0438%u0434,1,Authorship,1,Title</div><div class="auto-geogebra-messages-evaluation">Incomplete%20activity,Activity%3A%20Passed.%20Score%3A%20%25s,Activity%3A%20Not%20passed.%20Score%3A%20%25s,Save%20score,Minimum%20score%20needed%20to%20pass%20this%20activity%3A%20%25s</div><div class="auto-geogebra-messages-scorm">The%20score%20can%27t%20be%20saved%20because%20this%20page%20is%20not%20part%20of%20a%20SCORM%20package,Your%20score,Score,Weight,The%20last%20score%20saved%20is</div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwqkczio-ketoehgw2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Музыка, дыбыс және толқындар</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Музыка, дыбыс және толқындар</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Музыка, дыбыс және толқындар</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwqkczio-ketoehgw2</odePageId>
+      <odeBlockId>block-mwqkd5rl-lamyqqd63</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwqkczio-ketoehgw2</odePageId>
+          <odeBlockId>block-mwqkd5rl-lamyqqd63</odeBlockId>
+          <odeIdeviceId>idevice-1795274971760-jte434h3f</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h5>Тригонометрияның музыка мен дыбыс әлеміндегі қолданылуы</h5>
+<p>Оқушылар синусоида арқылы дыбыс толқынын түсінеді, амплитуда мен периодты ажыратады және жиілік пен дыбыс биіктігінің байланысын анықтайды.</p>
+<p><img src="{{context_path}}/content/resources/mceclip2_2.png" width="404" height="246" /></p>
+<p>Дыбыс — ауада таралатын механикалық толқын. Мысалы, гитара ішегін шерткен кезде ішек тербеледі. Осы тербеліс ауа бөлшектеріне беріліп, дыбыс толқыны пайда болады.</p>
+<p>Дыбыстың тербелісін математикалық түрде синусоида арқылы көрсетуге болады:</p>
+<p style="text-align: center;">\[ y=A\sin(2\pi ft) \]<br /></p>
+<p>Мұндағы:</p>
+<p>\(A\) — амплитуда, тербелістің ең үлкен ауытқуы;<br />\(f\) — жиілік, бір секундтағы тербеліс саны (Гц);<br />\(t\) — уақыт (секунд);<br />\(T\) — период, бір толық тербеліске кеткен уақыт.</p>
+<p style="text-align: center;"><br />\[ T=\frac{1}{f} \]</p>
+<p><br />Дыбыстың екі маңызды қасиеті:</p>
+<p>Жиілік артса, дыбыс жіңішкере түседі.<br />Амплитуда артса, дыбыс қаттырақ естіледі.</p>
+<p><img src="{{context_path}}/content/resources/mceclip3_1.png" width="492" height="336" /></p>
+<p>Мысал: Егер гитара ішегі секундына 440 рет тербелсе, оның жиілігі 440 Гц болады.</p>
+<p style="text-align: center;">\[ T=\frac{1}{440}\approx0{,}00227\text{ с} \]</p>
+<p><br />Демек, бір толық тербеліске шамамен 0,00227 секунд кетеді.</p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795274971760-jte434h3f","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<h5>Тригонометрияның музыка мен дыбыс әлеміндегі қолданылуы</h5>\n<p>Оқушылар синусоида арқылы дыбыс толқынын түсінеді, амплитуда мен периодты ажыратады және жиілік пен дыбыс биіктігінің байланысын анықтайды.</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip2_2.png\" width=\"404\" height=\"246\" /></p>\n<p>Дыбыс — ауада таралатын механикалық толқын. Мысалы, гитара ішегін шерткен кезде ішек тербеледі. Осы тербеліс ауа бөлшектеріне беріліп, дыбыс толқыны пайда болады.</p>\n<p>Дыбыстың тербелісін математикалық түрде синусоида арқылы көрсетуге болады:</p>\n<p style=\"text-align: center;\">\\[ y=A\\sin(2\\pi ft) \\]<br /></p>\n<p>Мұндағы:</p>\n<p>\\(A\\) — амплитуда, тербелістің ең үлкен ауытқуы;<br />\\(f\\) — жиілік, бір секундтағы тербеліс саны (Гц);<br />\\(t\\) — уақыт (секунд);<br />\\(T\\) — период, бір толық тербеліске кеткен уақыт.</p>\n<p style=\"text-align: center;\"><br />\\[ T=\\frac{1}{f} \\]</p>\n<p><br />Дыбыстың екі маңызды қасиеті:</p>\n<p>Жиілік артса, дыбыс жіңішкере түседі.<br />Амплитуда артса, дыбыс қаттырақ естіледі.</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip3_1.png\" width=\"492\" height=\"336\" /></p>\n<p>Мысал: Егер гитара ішегі секундына 440 рет тербелсе, оның жиілігі 440 Гц болады.</p>\n<p style=\"text-align: center;\">\\[ T=\\frac{1}{440}\\approx0{,}00227\\text{ с} \\]</p>\n<p><br />Демек, бір толық тербеліске шамамен 0,00227 секунд кетеді.</p>\n<p><br /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mwqkczio-ketoehgw2</odePageId>
+      <odeBlockId>block-mwqki3xl-zg59v9i9e</odeBlockId>
+      <blockName>Interactive video</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwqkczio-ketoehgw2</odePageId>
+          <odeBlockId>block-mwqki3xl-zg59v9i9e</odeBlockId>
+          <odeIdeviceId>idevice-1795275202664-0u779sqpy</odeIdeviceId>
+          <odeIdeviceTypeName>interactive-video</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="game-evaluation-ids js-hidden" data-id="idevice-1795275202664-0u779sqpy" data-evaluationb="false" data-evaluationid="f15c17a0-40d8-487f-b22b-dbd53a37de1f"></div>			<div class="exe-interactive-video">				<p id="exe-interactive-video-file" class="js-hidden">					<a href="https://www.youtube.com/watch?v=oswC6HiqHjM?si=NhzxvqLYiKJZCob3">com/watch?v=oswC6HiqHjM?si=NhzxvqLYiKJZCob3</a>				</p>				<script id="exe-interactive-video-contents" type="application/json">					
+{"slides":[],"i18n":{"start":"Start","results":"Results","slide":"Slide (frame)","score":"Score","seen":"Seen","total":"Total","seeAll":"see all the slides and answer all the questions","noSlides":"This video has no interactive elements.","goOn":"Continue","error":"Error","dataError":"Incompatible code","onlyOne":"Only one interactive video per page.","cover":"Cover","fsWarning":"Exit the fullscreen mode (Esc) to see the current slide","right":"Right!","wrong":"Wrong","sortableListInstructions":"Drag and drop or use the arrows.","up":"Move up","down":"Move down","rightAnswer":"Right answer:","notAnswered":"Please finish the activity","check":"Check","newWindow":"New Window","msgSaveAuto":"Your score will be automatically saved after each question.","msgYouScore":"Your score","msgYouLastScore":"The last score saved is","msgActityComply":"You have already done this activity.","msgPlaySeveralTimes":"You can do this activity as many times as you want","msgScoreScorm":"The score can't be saved because this page is not part of a SCORM package.","msgEndGameScore":"Please start the game before saving your score.","msgSeveralScore":"You can save the score as many times as you want","msgOnlySaveScore":"You can only save the score once!","msgOnlySave":"You can only save once","msgOnlySaveAuto":"Your score will be saved after each question. You can only play once.","msgUncompletedActivity":"Incomplete activity","msgSuccessfulActivity":"Activity: Passed. Score: %s","msgUnsuccessfulActivity":"Activity: Not passed. Score: %s","msgPassScore":"Minimum score needed to pass this activity: %s","msgTypeGame":"Interactive video","youtubePreviewNotice":"YouTube videos cannot be embedded in preview mode. They will work correctly when exported and served from a web server."},"scorm":{"isScorm":0,"textButtonScorm":"Save score","repeatActivity":true,"weighted":100},"scoreNIA":false,"evaluation":false,"evaluationID":"f15c17a0-40d8-487f-b22b-dbd53a37de1f","passScoreMode":"global","passScoreCustom":5,"ideviceID":"idevice-1795275202664-0u779sqpy"}				</script>			</div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mwqkczio-ketoehgw2</odePageId>
+      <odeBlockId>block-mwqkpjee-v0341gi6b</odeBlockId>
+      <blockName>Form</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwqkczio-ketoehgw2</odePageId>
+          <odeBlockId>block-mwqkpjee-v0341gi6b</odeBlockId>
+          <odeIdeviceId>idevice-1795275549302-jvfr9hy7r</odeIdeviceId>
+          <odeIdeviceTypeName>form</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-form-container">
+  <div class="game-evaluation-ids js-hidden" data-id="idevice-1795275549302-jvfr9hy7r" data-evaluationb="false" data-evaluationid="f15c17a0-40d8-487f-b22b-dbd53a37de1f"></div>
+            <div id="frmMainContainer-idevice-1795275549302-jvfr9hy7r" class="form-IDevice" data-id="idevice-1795275549302-jvfr9hy7r">
+                <div class="form-Data js-hidden">{}</div>
+                <div class="form-instructions"><p>Complete the questions in the following quiz</p></div>
+                <div class="FRMP-GameScoreBoard" style="display:none;">
+                    <div>
+                        <strong><span class="sr-av">Time per question:</span></strong>
+                        <span id="frmPTime-idevice-1795275549302-jvfr9hy7r">00:00</span>
+                    </div>
+                </div>
+                <div class="FRMP-StartGame" id="frmStartGameDiv-idevice-1795275549302-jvfr9hy7r" style="display:none;">
+                      <button  id="frmStartGame-idevice-1795275549302-jvfr9hy7r" type="button" class="btn btn-primary">Click here to start</button>
+                </div>
+                <div class="form-body" id="frmBody-idevice-1795275549302-jvfr9hy7r" style="display:block;">
+                    <div class="FRMP-Questions">
+                        <div id="form-questions-idevice-1795275549302-jvfr9hy7r" > </div>
+                        <div id="frmCover-idevice-1795275549302-jvfr9hy7r" class="FRMP-Cover"> </div>
+                    </div>
+                    <div id="resultsContainer-idevice-1795275549302-jvfr9hy7r" class="form-results-container inline">
+                        <div id="form-score-idevice-1795275549302-jvfr9hy7r" class="score-text">Score.</div>
+                        <div id="form-result-test-idevice-1795275549302-jvfr9hy7r" class="score-text phrase-score"></div>
+                    </div>
+                    <div class="form-buttons-container inline">
+                        <input id="form-button-check-idevice-1795275549302-jvfr9hy7r" class="btn btn-primary" type="button" value="Check"
+                            data-id="idevice-1795275549302-jvfr9hy7r" />
+                        <input id="form-button-reset-idevice-1795275549302-jvfr9hy7r" type="button" value="Reset"
+                            data-id="idevice-1795275549302-jvfr9hy7r" class="btn btn-primary"  style="display:none" />
+                        <input id="form-button-show-answers-idevice-1795275549302-jvfr9hy7r" class="btn btn-primary" type="button" value="Show answers"
+                            data-id="idevice-1795275549302-jvfr9hy7r" style="display: " />
+
+                    </div>
+                </div>
+                <div class="Games-BottonContainer d-flex align-items-center justify-content-end mx-auto p-0 w-100"></div>
+                
+            </div>
+            <div class="questionsMedia" style="display:none"></div>
+            
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795275549302-jvfr9hy7r","evaluation":false,"evaluationID":"f15c17a0-40d8-487f-b22b-dbd53a37de1f","passScoreMode":"global","passScoreCustom":5,"repeatActivity":true,"isScorm":0,"textButtonScorm":"Save score","weighted":100,"msgs":{"msgScoreScorm":"The score can't be saved because this page is not part of a SCORM package.","msgYouScore":"You scores is","msgEndGameScore":"Please start the game before saving your score.","msgScore":"Score","msgWeight":"Weight","msgYouLastScore":"The last score saved is","msgOnlySaveScore":"You can only save the score once!","msgOnlySave":"You can only save once","msgOnlySaveAuto":"Your score will be saved after each question. You can only play once.","msgSaveAuto":"Your score will be automatically saved after each question.","msgSeveralScore":"You can save the score as many times as you want","msgPlaySeveralTimes":"You can do this activity as many times as you want","msgActityComply":"You have already done this activity.","msgUncompletedActivity":"Incomplete activity","msgSuccessfulActivity":"Activity: Passed. Score: %s","msgUnsuccessfulActivity":"Activity: Not passed. Score: %s","msgPassScore":"Minimum score needed to pass this activity: %s","msgTypeGame":"Form","msgStartGame":"Click here to start","msgTime":"Time per question","msgSaveScore":"Save score","msgResult":"Result","msgCheck":"Check","msgReset":"Reset","msgShowAnswers":"Show answers","msgTestResultPass":"Congratulations! You passed the test","msgTestResultNotPass":"Sorry. You failed the test","msgTrueFalseHelp":"Select whether the statement is true or false","msgDropdownHelp":"Choose the correct answer among the options proposed","msgFillHelp":"Fill in the blanks with the appropriate word","msgSingleSelectionHelp":"Multiple choice with only one correct answer","msgMultipleSelectionHelp":"Multiple choice with multiple corrects answers","msgPlayStart":"Click here to start","msgTrue":"True","msgFalse":"False","msgNext":"Next","msgPrevious":"Previous","msgSuggestion":"Suggestion","msgOk":"Correct","msgKO":"Incorrect","msgHide":"Hide"},"id":"idevice-1795275549302-jvfr9hy7r","questionsRandom":false,"percentageQuestions":"100","time":"0","eXeFormInstructions":"<p>Complete the questions in the following quiz</p>","questionsData":[{"id":"1795275625101-L2C1M","activityType":"fill","baseText":"<p>Дыбыс қалай пайда болады?</p>","feedbackRight":"","feedbackWrong":"","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":true,"strict":true,"order":0,"customScore":1,"time":0},{"id":"1795275642423-7X16S","activityType":"fill","baseText":"<p>Дыбыс толқынын графикте қандай функциямен көрсетуге болады?</p>","feedbackRight":"","feedbackWrong":"","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":true,"strict":true,"order":0,"customScore":1,"time":0}],"addBtnAnswers":true,"eXeIdeviceTextAfter":"","showSlider":false}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mwqkczio-ketoehgw2</odePageId>
+      <odeBlockId>block-mwql0209-w7uq2stzt</odeBlockId>
+      <blockName>Form</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwqkczio-ketoehgw2</odePageId>
+          <odeBlockId>block-mwql0209-w7uq2stzt</odeBlockId>
+          <odeIdeviceId>idevice-1795276039976-p9djsay3g</odeIdeviceId>
+          <odeIdeviceTypeName>form</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-form-container">
+  <div class="game-evaluation-ids js-hidden" data-id="idevice-1795276039976-p9djsay3g" data-evaluationb="false" data-evaluationid="f15c17a0-40d8-487f-b22b-dbd53a37de1f"></div>
+            <div id="frmMainContainer-idevice-1795276039976-p9djsay3g" class="form-IDevice" data-id="idevice-1795276039976-p9djsay3g">
+                <div class="form-Data js-hidden">{}</div>
+                <div class="form-instructions"><p>Complete the questions in the following quiz</p></div>
+                <div class="FRMP-GameScoreBoard" style="display:none;">
+                    <div>
+                        <strong><span class="sr-av">Time per question:</span></strong>
+                        <span id="frmPTime-idevice-1795276039976-p9djsay3g">00:00</span>
+                    </div>
+                </div>
+                <div class="FRMP-StartGame" id="frmStartGameDiv-idevice-1795276039976-p9djsay3g" style="display:none;">
+                      <button  id="frmStartGame-idevice-1795276039976-p9djsay3g" type="button" class="btn btn-primary">Click here to start</button>
+                </div>
+                <div class="form-body" id="frmBody-idevice-1795276039976-p9djsay3g" style="display:block;">
+                    <div class="FRMP-Questions">
+                        <div id="form-questions-idevice-1795276039976-p9djsay3g" > </div>
+                        <div id="frmCover-idevice-1795276039976-p9djsay3g" class="FRMP-Cover"> </div>
+                    </div>
+                    <div id="resultsContainer-idevice-1795276039976-p9djsay3g" class="form-results-container inline">
+                        <div id="form-score-idevice-1795276039976-p9djsay3g" class="score-text">Score.</div>
+                        <div id="form-result-test-idevice-1795276039976-p9djsay3g" class="score-text phrase-score"></div>
+                    </div>
+                    <div class="form-buttons-container inline">
+                        <input id="form-button-check-idevice-1795276039976-p9djsay3g" class="btn btn-primary" type="button" value="Check"
+                            data-id="idevice-1795276039976-p9djsay3g" />
+                        <input id="form-button-reset-idevice-1795276039976-p9djsay3g" type="button" value="Reset"
+                            data-id="idevice-1795276039976-p9djsay3g" class="btn btn-primary"  style="display:none" />
+                        <input id="form-button-show-answers-idevice-1795276039976-p9djsay3g" class="btn btn-primary" type="button" value="Show answers"
+                            data-id="idevice-1795276039976-p9djsay3g" style="display: " />
+
+                    </div>
+                </div>
+                <div class="Games-BottonContainer d-flex align-items-center justify-content-end mx-auto p-0 w-100"></div>
+                
+            </div>
+            <div class="questionsMedia" style="display:none"></div>
+            
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795276039976-p9djsay3g","evaluation":false,"evaluationID":"f15c17a0-40d8-487f-b22b-dbd53a37de1f","passScoreMode":"global","passScoreCustom":5,"repeatActivity":true,"isScorm":0,"textButtonScorm":"Save score","weighted":100,"msgs":{"msgScoreScorm":"The score can't be saved because this page is not part of a SCORM package.","msgYouScore":"You scores is","msgEndGameScore":"Please start the game before saving your score.","msgScore":"Score","msgWeight":"Weight","msgYouLastScore":"The last score saved is","msgOnlySaveScore":"You can only save the score once!","msgOnlySave":"You can only save once","msgOnlySaveAuto":"Your score will be saved after each question. You can only play once.","msgSaveAuto":"Your score will be automatically saved after each question.","msgSeveralScore":"You can save the score as many times as you want","msgPlaySeveralTimes":"You can do this activity as many times as you want","msgActityComply":"You have already done this activity.","msgUncompletedActivity":"Incomplete activity","msgSuccessfulActivity":"Activity: Passed. Score: %s","msgUnsuccessfulActivity":"Activity: Not passed. Score: %s","msgPassScore":"Minimum score needed to pass this activity: %s","msgTypeGame":"Form","msgStartGame":"Click here to start","msgTime":"Time per question","msgSaveScore":"Save score","msgResult":"Result","msgCheck":"Check","msgReset":"Reset","msgShowAnswers":"Show answers","msgTestResultPass":"Congratulations! You passed the test","msgTestResultNotPass":"Sorry. You failed the test","msgTrueFalseHelp":"Select whether the statement is true or false","msgDropdownHelp":"Choose the correct answer among the options proposed","msgFillHelp":"Fill in the blanks with the appropriate word","msgSingleSelectionHelp":"Multiple choice with only one correct answer","msgMultipleSelectionHelp":"Multiple choice with multiple corrects answers","msgPlayStart":"Click here to start","msgTrue":"True","msgFalse":"False","msgNext":"Next","msgPrevious":"Previous","msgSuggestion":"Suggestion","msgOk":"Correct","msgKO":"Incorrect","msgHide":"Hide"},"id":"idevice-1795276039976-p9djsay3g","questionsRandom":false,"percentageQuestions":"100","time":"0","eXeFormInstructions":"<p>Complete the questions in the following quiz</p>","questionsData":[{"id":"1795276072216-RX6PC","activityType":"true-false","baseText":"<p>1. Дыбыс тербеліс нәтижесінде пайда болады.</p>","feedbackRight":"","feedbackWrong":"","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0},{"id":"1795276085202-RBNUO","activityType":"true-false","baseText":"<p>Жиілік артқан сайын дыбыс жіңішкере түседі.</p>","feedbackRight":"","feedbackWrong":"","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0},{"id":"1795276106689-Q2KL8","activityType":"true-false","baseText":"<p>Амплитуда дыбыстың жіңішкелігін анықтайды.</p>","feedbackRight":"","feedbackWrong":"","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0},{"id":"1795276130075-QRDZA","activityType":"true-false","baseText":"<p> Период — бір толық тербеліске кеткен уақыт.</p>","feedbackRight":"","feedbackWrong":"","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0},{"id":"1795276145081-4D4VE","activityType":"true-false","baseText":"<p>Синусоида дыбыс тербелісін график түрінде көрсетуге көмектеседі.</p>","feedbackRight":"","feedbackWrong":"","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0}],"addBtnAnswers":true,"eXeIdeviceTextAfter":"","showSlider":false}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mwqkczio-ketoehgw2</odePageId>
+      <odeBlockId>block-mwql2oqs-10t07s9cb</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwqkczio-ketoehgw2</odePageId>
+          <odeBlockId>block-mwql2oqs-10t07s9cb</odeBlockId>
+          <odeIdeviceId>idevice-1795276162755-b1h0edutm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h5>5. Практикалық жоба</h5>
+<p>«Музыканың математикалық құпиясы»</p>
+<p>Оқушыларға шағын зерттеу тапсырмасы:</p>
+<p>Гитара немесе басқа музыкалық аспапты таңдау.<br />Дыбыстың қалай пайда болатынын түсіндіру.<br />Дыбыс толқынының синусоида графигін салу.<br />Амплитуда мен жиіліктің дыбысқа әсерін сипаттау.<br />«Математика мен музыка қалай байланысады?» деген сұраққа қорытынды жасау.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795276162755-b1h0edutm","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<h5>5. Практикалық жоба</h5>\n<p>«Музыканың математикалық құпиясы»</p>\n<p>Оқушыларға шағын зерттеу тапсырмасы:</p>\n<p>Гитара немесе басқа музыкалық аспапты таңдау.<br />Дыбыстың қалай пайда болатынын түсіндіру.<br />Дыбыс толқынының синусоида графигін салу.<br />Амплитуда мен жиіліктің дыбысқа әсерін сипаттау.<br />«Математика мен музыка қалай байланысады?» деген сұраққа қорытынды жасау.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwql42qu-ue2ci6jv9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Спорттағы тригонометрия</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Спорттағы тригонометрия</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Спорттағы тригонометрия</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwql42qu-ue2ci6jv9</odePageId>
+      <odeBlockId>block-mwql48ux-nrgxumbss</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwql42qu-ue2ci6jv9</odePageId>
+          <odeBlockId>block-mwql48ux-nrgxumbss</odeBlockId>
+          <odeIdeviceId>idevice-1795276235480-ut9264rvl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Тақырып: Спорттағы қозғалыс, бұрыш және траектория</p>
+<p>Мақсаты: Тригонометрияның спорттағы қолданысын түсіндіру, спорттық қозғалыстардағы бұрыш, биіктік, қашықтық және траектория арасындағы байланысты анықтау.</p>
+<h5>1. Тригонометрия және спорт</h5>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/mceclip5_1.png" width="630" height="369" /></p>
+<p>Спортта жоғары нәтиже көрсету үшін тек күш пен жылдамдық жеткіліксіз. Қозғалыстың бағытын, бұрышын, қашықтығын және траекториясын да есептеу маңызды.</p>
+<p>Тригонометрия спортшылардың қозғалысын зерттеуге және нәтижені жақсартуға көмектеседі.</p>
+<p>Спорттағы тригонометрияның қолданылуы:</p>
+<p>Баскетболда — доптың себетке қарай ұшу бұрышын және траекториясын анықтау.<br />Футболда — допты тебу бағыты мен көтерілу бұрышын есептеу.<br />Жеңіл атлетикада — секіру кезіндегі бұрыш пен қашықтықты зерттеу.<br />Гимнастикада — спортшының айналу бұрышын және дене қозғалысын талдау.<br />Шаңғы спортында — еңістің көлбеу бұрышын және қозғалыс бағытын анықтау.</p>
+<h5>2. Баскетболдағы тригонометрия</h5>
+<p><img src="{{context_path}}/content/resources/mceclip6_1.png" width="525" height="293" /></p>
+<p>Баскетболшы допты себетке лақтырғанда доп белгілі бір бұрышпен жоғары көтеріледі. Оның қозғалысы парабола тәрізді траектория құрайды.</p>
+<p>Доптың бастапқы жылдамдығы мен лақтыру бұрышы оның ұшу бағытына әсер етеді.</p>
+<p>Мысалы, доптың бастапқы жылдамдығы \(v\), ал лақтыру бұрышы \(\alpha\) болса, жылдамдықтың құраушылары:</p>
+<p>\[ v_x=v\cos\alpha \]<br />\[ v_y=v\sin\alpha \]<br />Мұнда:</p>
+<p>\(v_x\) — көлденең бағыттағы жылдамдық;<br />\(v_y\) — тік бағыттағы жылдамдық;<br />\(v\) — бастапқы жылдамдық;<br />\(\alpha\) — лақтыру бұрышы.<br />Қорытынды: Синус пен косинус доптың қозғалысын екі бағытқа бөліп зерттеуге мүмкіндік береді.</p>
+<h5>3. Футболдағы тригонометрия</h5>
+<p><img src="{{context_path}}/content/resources/mceclip7_1.png" width="639" height="385" /></p>
+<p>Футболшы допты қақпаға бағыттағанда тебу бұрышы мен күшін ескереді. Доптың ұшу траекториясы бастапқы жылдамдыққа, бұрышқа және ауа кедергісіне байланысты.</p>
+<p>Мысалы, футболшы допты \(30^\circ\) бұрышпен тепті делік. Егер бастапқы жылдамдығы 20 м/с болса:</p>
+<p>\[ v_y=20\sin30^\circ=10\text{ м/с} \]<br />\[ v_x=20\cos30^\circ\approx17{,}32\text{ м/с} \]<br />Бұл есеп доп жылдамдығының тік және көлденең құраушыларын көрсетеді.</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795276235480-ut9264rvl","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<p>Тақырып: Спорттағы қозғалыс, бұрыш және траектория</p>\n<p>Мақсаты: Тригонометрияның спорттағы қолданысын түсіндіру, спорттық қозғалыстардағы бұрыш, биіктік, қашықтық және траектория арасындағы байланысты анықтау.</p>\n<h5>1. Тригонометрия және спорт</h5>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/mceclip5_1.png\" width=\"630\" height=\"369\" /></p>\n<p>Спортта жоғары нәтиже көрсету үшін тек күш пен жылдамдық жеткіліксіз. Қозғалыстың бағытын, бұрышын, қашықтығын және траекториясын да есептеу маңызды.</p>\n<p>Тригонометрия спортшылардың қозғалысын зерттеуге және нәтижені жақсартуға көмектеседі.</p>\n<p>Спорттағы тригонометрияның қолданылуы:</p>\n<p>Баскетболда — доптың себетке қарай ұшу бұрышын және траекториясын анықтау.<br />Футболда — допты тебу бағыты мен көтерілу бұрышын есептеу.<br />Жеңіл атлетикада — секіру кезіндегі бұрыш пен қашықтықты зерттеу.<br />Гимнастикада — спортшының айналу бұрышын және дене қозғалысын талдау.<br />Шаңғы спортында — еңістің көлбеу бұрышын және қозғалыс бағытын анықтау.</p>\n<h5>2. Баскетболдағы тригонометрия</h5>\n<p><img src=\"{{context_path}}/content/resources/mceclip6_1.png\" width=\"525\" height=\"293\" /></p>\n<p>Баскетболшы допты себетке лақтырғанда доп белгілі бір бұрышпен жоғары көтеріледі. Оның қозғалысы парабола тәрізді траектория құрайды.</p>\n<p>Доптың бастапқы жылдамдығы мен лақтыру бұрышы оның ұшу бағытына әсер етеді.</p>\n<p>Мысалы, доптың бастапқы жылдамдығы \\(v\\), ал лақтыру бұрышы \\(\\alpha\\) болса, жылдамдықтың құраушылары:</p>\n<p>\\[ v_x=v\\cos\\alpha \\]<br />\\[ v_y=v\\sin\\alpha \\]<br />Мұнда:</p>\n<p>\\(v_x\\) — көлденең бағыттағы жылдамдық;<br />\\(v_y\\) — тік бағыттағы жылдамдық;<br />\\(v\\) — бастапқы жылдамдық;<br />\\(\\alpha\\) — лақтыру бұрышы.<br />Қорытынды: Синус пен косинус доптың қозғалысын екі бағытқа бөліп зерттеуге мүмкіндік береді.</p>\n<h5>3. Футболдағы тригонометрия</h5>\n<p><img src=\"{{context_path}}/content/resources/mceclip7_1.png\" width=\"639\" height=\"385\" /></p>\n<p>Футболшы допты қақпаға бағыттағанда тебу бұрышы мен күшін ескереді. Доптың ұшу траекториясы бастапқы жылдамдыққа, бұрышқа және ауа кедергісіне байланысты.</p>\n<p>Мысалы, футболшы допты \\(30^\\circ\\) бұрышпен тепті делік. Егер бастапқы жылдамдығы 20 м/с болса:</p>\n<p>\\[ v_y=20\\sin30^\\circ=10\\text{ м/с} \\]<br />\\[ v_x=20\\cos30^\\circ\\approx17{,}32\\text{ м/с} \\]<br />Бұл есеп доп жылдамдығының тік және көлденең құраушыларын көрсетеді.</p>\n<p></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwqmjqgk-w67sgq6sx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Навигация және ғарыш</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Навигация және ғарыш</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Навигация және ғарыш</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwqmjqgk-w67sgq6sx</odePageId>
+      <odeBlockId>block-mwqmjys5-1ytqanefl</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwqmjqgk-w67sgq6sx</odePageId>
+          <odeBlockId>block-mwqmjys5-1ytqanefl</odeBlockId>
+          <odeIdeviceId>idevice-1795278648532-dqhap7oo2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Тақырып: Тригонометрия — Жерді бағдарлау мен ғарышты зерттеудің математикалық құралы.</p>
+<p>Мақсаты: Тригонометрияның навигацияда, GPS жүйесінде, астрономияда және ғарыш аппараттарының қозғалысын есептеуде қолданылуын түсіндіру.</p>
+<h5>1. Навигациядағы тригонометрия</h5>
+<p><img src="{{context_path}}/content/resources/mceclip8_1.png" width="659" height="366" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>Навигация — адамның немесе көлік құралының орналасқан жерін анықтау және қажетті бағытқа қозғалу жүйесі.</p>
+<p>Қазіргі кезде тригонометрия навигацияның көптеген салаларында қолданылады:</p>
+<p>GPS жүйесінде — спутниктерден алынған сигналдар арқылы орналасқан орынды анықтауда;<br />Теңіз навигациясында — кеменің бағыты мен арақашықтығын есептеуде;<br />Авиацияда — ұшақтың бағытын, биіктігін және қозғалысын жоспарлауда;<br />Геодезияда — жердегі нысандардың арақашықтығы мен биіктігін өлшеуде.<br />Мысалы, бақылаушы белгілі бір нысанға дейінгі горизонталь қашықтықты және көтерілу бұрышын білсе, оның биіктігін тангенс арқылы есептей алады:</p>
+<p style="text-align: center;">\[ \tan\alpha=\frac{h}{d} \]</p>
+<p><br />Осыдан:</p>
+<p style="text-align: center;">\[ h=d\cdot\tan\alpha \]</p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/mceclip9.png" width="589" height="401" /></p>
+<p>Мысал:</p>
+<p>Зерттеуші таудан 100 метр қашықтықта тұр. Таудың шыңына қарағандағы көтерілу бұрышы \(30^\circ\). Таудың бақылаушы тұрған деңгейден биіктігін табайық.</p>
+<p style="text-align: center;">\[ h=100\cdot\tan30^\circ \]<br />\[ h\approx100\cdot0{,}577=57{,}7\text{ м} \]</p>
+<p style="text-align: left;"><br />Демек, таудың биіктігі бақылаушы деңгейінен шамамен 57,7 метр жоғары.</p>
+<h5 style="text-align: left;">2. Ғарыштағы тригонометрия</h5>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/mceclip10.png" width="734" height="353" /></p>
+<p>Ғарышты зерттеу кезінде ғалымдар өте үлкен қашықтықтарды, бұрыштарды және қозғалыс бағыттарын есептейді. Бұл жұмыстарда тригонометрия маңызды рөл атқарады.</p>
+<p>Қолданылу бағыттары:</p>
+<p>Ғарыш аппараттарының траекториясы: аппараттың қозғалыс бағыты мен орбитасын есептеу.<br />Планеталарды зерттеу: аспан денелерінің орналасуын және бұрыштық қашықтығын анықтау.<br />Жұлдыздарға дейінгі қашықтық: параллакс әдісі арқылы жақын жұлдыздардың арақашықтығын өлшеу.<br />Спутниктер: орбитадағы қозғалыс пен орналасуды есептеу.</p>
+<p style="text-align: center;"><br /></p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/mceclip11.png" width="713" height="388" /></p>
+<p>Параллакс әдісі дегеніміз не?</p>
+<p>Жер Күнді айнала қозғалғандықтан, жақын жұлдыздардың алыстағы жұлдыздарға қатысты орны өзгергендей көрінеді. Ғалымдар осы бұрыштық өзгерісті өлшеп, жұлдызға дейінгі қашықтықты есептейді.</p>
+<p>Астрономияда параллакс бұрышы \(p\) доға секундымен өлшенсе, қашықтық парсекпен мына формула арқылы анықталады:</p>
+<p style="text-align: center;">\[ d=\frac{1}{p} \]</p>
+<p><br />Мысалы, жұлдыздың параллаксы \(0{,}5\) доға секунды болса:</p>
+<p style="text-align: center;">\[ d=\frac{1}{0{,}5}=2\text{ парсек} \]</p>
+<p><br />Демек, жұлдыз бізден 2 парсек қашықтықта орналасқан.</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795278648532-dqhap7oo2","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<p>Тақырып: Тригонометрия — Жерді бағдарлау мен ғарышты зерттеудің математикалық құралы.</p>\n<p>Мақсаты: Тригонометрияның навигацияда, GPS жүйесінде, астрономияда және ғарыш аппараттарының қозғалысын есептеуде қолданылуын түсіндіру.</p>\n<h5>1. Навигациядағы тригонометрия</h5>\n<p><img src=\"{{context_path}}/content/resources/mceclip8_1.png\" width=\"659\" height=\"366\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>Навигация — адамның немесе көлік құралының орналасқан жерін анықтау және қажетті бағытқа қозғалу жүйесі.</p>\n<p>Қазіргі кезде тригонометрия навигацияның көптеген салаларында қолданылады:</p>\n<p>GPS жүйесінде — спутниктерден алынған сигналдар арқылы орналасқан орынды анықтауда;<br />Теңіз навигациясында — кеменің бағыты мен арақашықтығын есептеуде;<br />Авиацияда — ұшақтың бағытын, биіктігін және қозғалысын жоспарлауда;<br />Геодезияда — жердегі нысандардың арақашықтығы мен биіктігін өлшеуде.<br />Мысалы, бақылаушы белгілі бір нысанға дейінгі горизонталь қашықтықты және көтерілу бұрышын білсе, оның биіктігін тангенс арқылы есептей алады:</p>\n<p style=\"text-align: center;\">\\[ \\tan\\alpha=\\frac{h}{d} \\]</p>\n<p><br />Осыдан:</p>\n<p style=\"text-align: center;\">\\[ h=d\\cdot\\tan\\alpha \\]</p>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/mceclip9.png\" width=\"589\" height=\"401\" /></p>\n<p>Мысал:</p>\n<p>Зерттеуші таудан 100 метр қашықтықта тұр. Таудың шыңына қарағандағы көтерілу бұрышы \\(30^\\circ\\). Таудың бақылаушы тұрған деңгейден биіктігін табайық.</p>\n<p style=\"text-align: center;\">\\[ h=100\\cdot\\tan30^\\circ \\]<br />\\[ h\\approx100\\cdot0{,}577=57{,}7\\text{ м} \\]</p>\n<p style=\"text-align: left;\"><br />Демек, таудың биіктігі бақылаушы деңгейінен шамамен 57,7 метр жоғары.</p>\n<h5 style=\"text-align: left;\">2. Ғарыштағы тригонометрия</h5>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/mceclip10.png\" width=\"734\" height=\"353\" /></p>\n<p>Ғарышты зерттеу кезінде ғалымдар өте үлкен қашықтықтарды, бұрыштарды және қозғалыс бағыттарын есептейді. Бұл жұмыстарда тригонометрия маңызды рөл атқарады.</p>\n<p>Қолданылу бағыттары:</p>\n<p>Ғарыш аппараттарының траекториясы: аппараттың қозғалыс бағыты мен орбитасын есептеу.<br />Планеталарды зерттеу: аспан денелерінің орналасуын және бұрыштық қашықтығын анықтау.<br />Жұлдыздарға дейінгі қашықтық: параллакс әдісі арқылы жақын жұлдыздардың арақашықтығын өлшеу.<br />Спутниктер: орбитадағы қозғалыс пен орналасуды есептеу.</p>\n<p style=\"text-align: center;\"><br /></p>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/mceclip11.png\" width=\"713\" height=\"388\" /></p>\n<p>Параллакс әдісі дегеніміз не?</p>\n<p>Жер Күнді айнала қозғалғандықтан, жақын жұлдыздардың алыстағы жұлдыздарға қатысты орны өзгергендей көрінеді. Ғалымдар осы бұрыштық өзгерісті өлшеп, жұлдызға дейінгі қашықтықты есептейді.</p>\n<p>Астрономияда параллакс бұрышы \\(p\\) доға секундымен өлшенсе, қашықтық парсекпен мына формула арқылы анықталады:</p>\n<p style=\"text-align: center;\">\\[ d=\\frac{1}{p} \\]</p>\n<p><br />Мысалы, жұлдыздың параллаксы \\(0{,}5\\) доға секунды болса:</p>\n<p style=\"text-align: center;\">\\[ d=\\frac{1}{0{,}5}=2\\text{ парсек} \\]</p>\n<p><br />Демек, жұлдыз бізден 2 парсек қашықтықта орналасқан.</p>\n<p></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mwqmjqgk-w67sgq6sx</odePageId>
+      <odeBlockId>block-mwqmszlo-j7f5dm1dx</odeBlockId>
+      <blockName>A-Z quiz</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwqmjqgk-w67sgq6sx</odePageId>
+          <odeBlockId>block-mwqmszlo-j7f5dm1dx</odeBlockId>
+          <odeIdeviceId>idevice-1795279069499-o5wah3v2l</odeIdeviceId>
+          <odeIdeviceTypeName>az-quiz-game</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="rosco-IDevice"><div class="game-evaluation-ids js-hidden" data-id="idevice-1795279069499-o5wah3v2l" data-evaluationb="false" data-evaluationid="f15c17a0-40d8-487f-b22b-dbd53a37de1f"></div><div class="rosco-version js-hidden">2</div><div class="rosco-instructions"><p>Observe the letters, identify and fill in the missing words.</p></div><div class="rosco-DataGame js-hidden">%E9%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%C0%FD%E1%F1%FD%B0%BE%B0%FB%FC%E1%E6%E0%E7%F1%E6%FB%FD%FC%E1%B0%A8%B0%AE%E2%AC%DD%F0%E1%F7%E0%E4%F7%B2%E6%FA%F7%B2%FE%F7%E6%E6%F7%E0%E1%BE%B2%FB%F6%F7%FC%E6%FB%F4%EB%B2%F3%FC%F6%B2%F4%FB%FE%FE%B2%FB%FC%B2%E6%FA%F7%B2%FF%FB%E1%E1%FB%FC%F5%B2%E5%FD%E0%F6%E1%BC%AE%BD%E2%AC%B0%BE%B0%E6%FB%FF%F7%C1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%A1%BE%B0%F6%E7%E0%F3%E6%FB%FD%FC%D5%F3%FF%F7%B0%A8%A0%A6%A2%BE%B0%FC%E7%FF%F0%F7%E0%C6%E7%E0%FC%E1%B0%A8%A3%BE%B0%E1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%E6%E0%E7%F7%BE%B0%E1%FA%FD%E5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FB%E6%FB%FC%F7%E0%F3%E0%EB%B0%A8%E9%B0%E1%FA%FD%E5%D1%FE%E7%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FE%E7%F7%D5%F3%FF%F7%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%D1%FE%E7%F7%B0%A8%A6%A2%BE%B0%E1%FA%FD%E5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%BE%B0%FF%F7%E1%E1%F3%F5%F7%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%EF%BE%B0%E5%FD%E0%F6%E1%D5%F3%FF%F7%B0%A8%C9%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D3%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%D3%u04D3%u04D0%u04D2%u04AC%u04AF%u04AC%u04AE%u04AA%u04DD%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%u0400%u04A2%u04D2%u04D9%u04DA%B2%u04A6%u04A7%u04AF%u04A7%u04A9%u04A7%u04D2%u04C4%u04AF%B2%u04A5%u04A7%u04D2%u04D0%u04D0%u04A7%u04AB%u04D0%u04C4%u04AF%B2%u0401%u04D9%u04A9%u04D9%u04AE%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D0%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D1%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%D1%u04AD%u04D1%u04D0%u04AF%u04AA%u04A8%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%u0484%u04A7%u04D2%u04A6%u04C4%B2%u04A2%u04AB%u04AF%u04A2%u04A9%u04A2%B2%u0409%u04AC%u04A5%u0401%u04A2%u04A9%u04A2%u04D0%u04D9%u04AF%B2%u04A4%u04A2%u04D3%u04A2%u04AF%u04A6%u04D9%B2%u0401%u04A2%u04D2%u04D9%u04DA%B2%u04AF%u04D9%u04D3%u04A2%u04AF%u04D9%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D6%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D7%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D4%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D5%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DA%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DB%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D8%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D9%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DE%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DF%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DC%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DD%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%DD%u04D2%u04A3%u04AA%u04D0%u04A2%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%u0400%u04A2%u04D2%u04D9%u04DA%B2%u04A2%u04AD%u04AD%u04A2%u04D2%u04A2%u04D0%u04D9%u04AF%u04D9%u0431%B2%u04A2%u04D3%u04AD%u04A2%u04AF%B2%u04A6%u04A7%u04AF%u04A7%u04D3%u04C4%u04AF%B2%u04A2%u04AB%u04AF%u04A2%u04A9%u04A2%B2%u0409%u04AC%u04A5%u0401%u04A2%u04A9%u04D1%B2%u04A4%u04AC%u04A9%u04D9%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C2%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C3%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C0%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C1%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C6%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%C6%u04A2%u04AF%u04A1%u04A7%u04AF%u04D3%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%u0483%u0423%u04D2%u04D9%u04DA%u0409%u04A2%B2%u04A3%u04A2%u04AB%u04A9%u04A2%u04AF%u04D9%u04D3%u04D0%u04D9%B2%u04A8%u04A2%u04D0%u04A7%u04D0%u04D0%u04A7%u04D2%u04A6%u04C4%u0431%B2%u0409%u04A2%u04D0%u04D9%u04AF%u04A2%u04D3%u04D9%u04AF%B2%u04D3%u04AA%u04AD%u04A2%u04D0%u04D0%u04A2%u04AB%u04D0%u04D9%u04AF%B2%u04D6%u04D1%u04AF%u04A8%u04D4%u04AA%u04DD%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C7%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C4%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C5%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%CA%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%CB%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C8%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%CF%BE%B0%FB%E1%C1%F1%FD%E0%FF%B0%A8%A2%BE%B0%E6%F7%EA%E6%D0%E7%E6%E6%FD%FC%C1%F1%FD%E0%FF%B0%A8%B0%C1%F3%E4%F7%B2%E1%F1%FD%E0%F7%B0%BE%B0%E0%F7%E2%F7%F3%E6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%E6%E0%E7%F7%BE%B0%E5%F7%FB%F5%FA%E6%F7%F6%B0%A8%A3%A2%A2%BE%B0%FE%F7%E6%E6%F7%E0%E1%B0%A8%B0%D3%D0%D1%D6%D7%D4%D5%DA%DB%D8%D9%DE%DF%DC%DD%C2%C3%C0%C1%C6%C7%C4%C5%CA%CB%C8%B0%BE%B0%E6%F7%EA%E6%D3%F4%E6%F7%E0%B0%A8%B0%B0%BE%B0%F1%F3%E1%F7%C1%F7%FC%E1%FB%E6%FB%E4%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E4%F7%E0%E1%FB%FD%FC%B0%A8%A0%BE%B0%FF%FD%F6%F7%D0%FD%F3%E0%F6%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%DB%D6%B0%A8%B0%F4%A3%A7%F1%A3%A5%F3%A2%BF%A6%A2%F6%AA%BF%A6%AA%A5%F4%BF%F0%A0%A0%F0%BF%F6%F0%F6%A7%A1%F3%A1%A5%F6%F7%A3%F4%B0%BE%B0%E2%F3%E1%E1%C1%F1%FD%E0%F7%DF%FD%F6%F7%B0%A8%B0%F5%FE%FD%F0%F3%FE%B0%BE%B0%E2%F3%E1%E1%C1%F1%FD%E0%F7%D1%E7%E1%E6%FD%FF%B0%A8%A7%BE%B0%FB%F6%B0%A8%B0%FB%F6%F7%E4%FB%F1%F7%BF%A3%A5%AB%A7%A0%A5%AB%A2%A4%AB%A6%AB%AB%BF%FD%A7%E5%F3%FA%A1%E4%A0%FE%B0%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%C0%F7%F3%F6%EB%B0%A8%B0%C0%F7%F3%F6%EB%AD%B0%BE%B0%FF%E1%F5%C1%E6%F3%E0%E6%D5%F3%FF%F7%B0%A8%B0%D1%FE%FB%F1%F9%B2%FA%F7%E0%F7%B2%E6%FD%B2%E1%E6%F3%E0%E6%B0%BE%B0%FF%E1%F5%DA%F3%E2%E2%F7%FC%B0%A8%B0%DF%FD%E4%F7%B2%FD%FC%B0%BE%B0%FF%E1%F5%C0%F7%E2%FE%EB%B0%A8%B0%C0%F7%E2%FE%EB%B0%BE%B0%FF%E1%F5%C1%E7%F0%FF%FB%E6%B0%A8%B0%C1%E7%F0%FF%FB%E6%B0%BE%B0%FF%E1%F5%D7%FC%E6%F7%E0%D1%FD%F6%F7%B0%A8%B0%D7%FC%E6%F7%E0%B2%E6%FA%F7%B2%F3%F1%F1%F7%E1%E1%B2%F1%FD%F6%F7%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%D1%FD%F6%F7%B0%A8%B0%C6%FA%F7%B2%F3%F1%F1%F7%E1%E1%B2%F1%FD%F6%F7%B2%FB%E1%B2%FC%FD%E6%B2%F1%FD%E0%E0%F7%F1%E6%B0%BE%B0%FF%E1%F5%D5%F3%FF%F7%DD%E4%F7%E0%B0%A8%B0%D5%F3%FF%F7%B2%DD%E4%F7%E0%B3%B0%BE%B0%FF%E1%F5%DC%F7%E5%C5%FD%E0%F6%B0%A8%B0%DC%F7%E5%B2%E5%FD%E0%F6%B0%BE%B0%FF%E1%F5%C1%E6%F3%E0%E6%C5%FB%E6%FA%B0%A8%B0%C1%E6%F3%E0%E6%E1%B2%E5%FB%E6%FA%B2%B7%A3%B0%BE%B0%FF%E1%F5%D1%FD%FC%E6%F3%FB%FC%E6%B0%A8%B0%D1%FD%FC%E6%F3%FB%FC%E1%B2%FE%F7%E6%E6%F7%E0%B2%B7%A3%B0%BE%B0%FF%E1%F5%C2%F3%E1%E1%B0%A8%B0%DF%FD%E4%F7%B2%FD%FC%B2%E6%FD%B2%E6%FA%F7%B2%FC%F7%EA%E6%B2%E5%FD%E0%F6%B0%BE%B0%FF%E1%F5%DB%FC%F6%FB%F1%F3%E6%F7%C5%FD%E0%F6%B0%A8%B0%C2%E0%FD%E4%FB%F6%F7%B2%F3%B2%E5%FD%E0%F6%B0%BE%B0%FF%E1%F5%D1%FE%E7%F7%B0%A8%B0%D1%FD%FD%FE%B3%B2%C6%FA%F7%B2%F1%FE%E7%F7%B2%FB%E1%A8%B0%BE%B0%FF%E1%F5%DC%F7%E5%D5%F3%FF%F7%B0%A8%B0%D1%FE%FB%F1%F9%B2%FA%F7%E0%F7%B2%F4%FD%E0%B2%F3%B2%FC%F7%E5%B2%F5%F3%FF%F7%B0%BE%B0%FF%E1%F5%CB%FD%E7%DA%F3%E1%B0%A8%B0%CB%FD%E7%B2%FA%F3%E4%F7%B2%F5%FD%E6%B2%B7%A3%B2%FA%FB%E6%E1%B2%F3%FC%F6%B2%B7%A0%B2%FF%FB%E1%E1%F7%E1%B0%BE%B0%FF%E1%F5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%D3%F1%F1%F7%E1%E1%B2%F1%FD%F6%F7%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%D3%F5%F3%FB%FC%B0%A8%B0%C2%FE%F3%EB%B2%D3%F5%F3%FB%FC%B0%BE%B0%FF%E1%F5%C0%F7%E3%E7%FB%E0%F7%F6%D3%F1%F1%F7%E1%E1%D9%F7%EB%B0%A8%B0%D3%F1%F1%F7%E1%E1%B2%F1%FD%F6%F7%B2%E0%F7%E3%E7%FB%E0%F7%F6%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%DE%FD%FD%F9%FB%FC%F5%B0%A8%B0%C6%FA%F7%B2%FB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B2%EB%FD%E7%B2%E5%F7%E0%F7%B2%FE%FD%FD%F9%FB%FC%F5%B2%F4%FD%E0%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%E6%F3%E0%E6%B0%A8%B0%D1%FE%FB%F1%F9%B2%FA%F7%E0%F7%B2%E6%FD%B2%E2%FE%F3%EB%B0%BE%B0%FF%E1%F5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%B0%DF%FB%FC%FB%FF%FB%E8%F7%B0%BE%B0%FF%E1%F5%DF%F3%EA%FB%FF%FB%E8%F7%B0%A8%B0%DF%F3%EA%FB%FF%FB%E8%F7%B0%BE%B0%FF%E1%F5%DA%FB%E6%E1%B0%A8%B0%DA%FB%E6%E1%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%E1%B0%A8%B0%D7%E0%E0%FD%E0%E1%B0%BE%B0%FF%E1%F5%C6%FB%FF%F7%B0%A8%B0%C6%FB%FF%F7%B2%DE%FB%FF%FB%E6%B2%BA%FF%FF%A8%E1%E1%BB%B0%BE%B0%FF%E1%F5%DD%FC%F7%C0%FD%E7%FC%F6%B0%A8%B0%DD%FC%F7%B2%E0%FD%E7%FC%F6%B0%BE%B0%FF%E1%F5%C6%FD%E5%C0%FD%E7%FC%F6%E1%B0%A8%B0%C6%E5%FD%B2%E0%FD%E7%FC%F6%E1%B0%BE%B0%FF%E1%F5%DB%FF%F3%F5%F7%B0%A8%B0%DB%FF%F3%F5%F7%B0%BE%B0%FF%E1%F5%DC%FD%DB%FF%F3%F5%F7%B0%A8%B0%DC%FD%B2%FB%FF%F3%F5%F7%B0%BE%B0%FF%E1%F5%C5%E0%FD%E6%F7%B0%A8%B0%C5%E0%FB%E6%F7%B2%E6%FA%F7%B2%F1%FD%E0%E0%F7%F1%E6%B2%E5%FD%E0%F6%B2%F3%FC%F6%B2%F1%FE%FB%F1%F9%B2%FD%FC%B2%C0%F7%E2%FE%EB%BC%B2%DB%F4%B2%EB%FD%E7%B2%FA%F7%E1%FB%E6%F3%E6%F7%BE%B2%F1%FE%FB%F1%F9%B2%FD%FC%B2%DF%FD%E4%F7%B2%FD%FC%BC%B0%BE%B0%FF%E1%F5%DC%FD%E6%DC%F7%E6%E5%FD%E0%F9%B0%A8%B0%CB%FD%E7%B2%F1%F3%FC%B2%FD%FC%FE%EB%B2%E2%FE%F3%EB%B2%E6%FA%FB%E1%B2%F5%F3%FF%F7%B2%E5%FB%E6%FA%B2%FB%FC%E6%F7%E0%FC%F7%E6%B2%F1%FD%FC%FC%F7%F1%E6%FB%FD%FC%BC%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F7%E1%B0%A8%B0%C0%FB%F5%FA%E6%B3%B2%EE%B2%D7%EA%F1%F7%FE%FE%F7%FC%E6%B3%B2%EE%B2%D5%E0%F7%F3%E6%B3%B2%EE%B2%C4%F7%E0%EB%B2%F5%FD%FD%F6%B3%B2%EE%B2%C2%F7%E0%F4%F7%F1%E6%B3%B0%BE%B0%FF%E1%F5%D4%F3%FB%FE%E7%E0%F7%E1%B0%A8%B0%DB%E6%B2%E5%F3%E1%B2%FC%FD%E6%B2%E6%FA%F3%E6%B3%B2%EE%B2%DB%FC%F1%FD%E0%E0%F7%F1%E6%B3%B2%EE%B2%DC%FD%E6%B2%F1%FD%E0%E0%F7%F1%E6%B3%B2%EE%B2%C1%FD%E0%E0%EB%B3%B2%EE%B2%D7%E0%E0%FD%E0%B3%B0%BE%B0%FF%E1%F5%D7%FC%F6%D5%F3%FF%F7%C1%F1%FD%E0%F7%B0%A8%B0%C2%FE%F7%F3%E1%F7%B2%E1%E6%F3%E0%E6%B2%E6%FA%F7%B2%F5%F3%FF%F7%B2%F0%F7%F4%FD%E0%F7%B2%E1%F3%E4%FB%FC%F5%B2%EB%FD%E7%E0%B2%E1%F1%FD%E0%F7%BC%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%C1%F1%FD%E0%FF%B0%A8%B0%C6%FA%F7%B2%E1%F1%FD%E0%F7%B2%F1%F3%FC%B5%E6%B2%F0%F7%B2%E1%F3%E4%F7%F6%B2%F0%F7%F1%F3%E7%E1%F7%B2%E6%FA%FB%E1%B2%E2%F3%F5%F7%B2%FB%E1%B2%FC%FD%E6%B2%E2%F3%E0%E6%B2%FD%F4%B2%F3%B2%C1%D1%DD%C0%DF%B2%E2%F3%F1%F9%F3%F5%F7%BC%B0%BE%B0%FF%E1%F5%C1%FA%FD%E5%C0%FD%E7%FE%F7%E6%E6%F7%B0%A8%B0%C1%FA%FD%E5%B2%E5%FD%E0%F6%B2%E5%FA%F7%F7%FE%B0%BE%B0%FF%E1%F5%DA%FB%F6%F7%C0%FD%E7%FE%F7%E6%E6%F7%B0%A8%B0%DA%FB%F6%F7%B2%E5%FD%E0%F6%B2%E5%FA%F7%F7%FE%B0%BE%B0%FF%E1%F5%C3%E7%F7%E1%E6%FB%FD%FC%B0%A8%B0%C3%E7%F7%E1%E6%FB%FD%FC%B0%BE%B0%FF%E1%F5%D3%FC%E1%E5%F7%E0%B0%A8%B0%D3%FC%E1%E5%F7%E0%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%C1%F1%FD%E0%F7%B0%A8%B0%CB%FD%E7%B2%F1%F3%FC%B2%FD%FC%FE%EB%B2%E1%F3%E4%F7%B2%E6%FA%F7%B2%E1%F1%FD%E0%F7%B2%FD%FC%F1%F7%B3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%B0%A8%B0%CB%FD%E7%B2%F1%F3%FC%B2%FD%FC%FE%EB%B2%E1%F3%E4%F7%B2%FD%FC%F1%F7%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%A8%B0%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%BE%B0%FF%E1%F5%CB%FD%E7%C1%F1%FD%E0%F7%B0%A8%B0%CB%FD%E7%E0%B2%E1%F1%FD%E0%F7%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%CB%FD%E7%E0%B2%E1%F1%FD%E0%F7%B2%E5%FB%FE%FE%B2%F0%F7%B2%E1%F3%E4%F7%F6%B2%F3%F4%E6%F7%E0%B2%F7%F3%F1%FA%B2%E3%E7%F7%E1%E6%FB%FD%FC%BC%B2%CB%FD%E7%B2%F1%F3%FC%B2%FD%FC%FE%EB%B2%E2%FE%F3%EB%B2%FD%FC%F1%F7%BC%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%CB%FD%E7%E0%B2%E1%F1%FD%E0%F7%B2%E5%FB%FE%FE%B2%F0%F7%B2%F3%E7%E6%FD%FF%F3%E6%FB%F1%F3%FE%FE%EB%B2%E1%F3%E4%F7%F6%B2%F3%F4%E6%F7%E0%B2%F7%F3%F1%FA%B2%E3%E7%F7%E1%E6%FB%FD%FC%BC%B0%BE%B0%FF%E1%F5%D3%E7%E6%FA%FD%E0%B0%A8%B0%D3%E7%E6%FA%FD%E0%E1%FA%FB%E2%B0%BE%B0%FF%E1%F5%C1%F7%E4%F7%E0%F3%FE%C1%F1%FD%E0%F7%B0%A8%B0%CB%FD%E7%B2%F1%F3%FC%B2%E1%F3%E4%F7%B2%E6%FA%F7%B2%E1%F1%FD%E0%F7%B2%F3%E1%B2%FF%F3%FC%EB%B2%E6%FB%FF%F7%E1%B2%F3%E1%B2%EB%FD%E7%B2%E5%F3%FC%E6%B0%BE%B0%FF%E1%F5%CB%FD%E7%DE%F3%E1%E6%C1%F1%FD%E0%F7%B0%A8%B0%C6%FA%F7%B2%FE%F3%E1%E6%B2%E1%F1%FD%E0%F7%B2%E1%F3%E4%F7%F6%B2%FB%E1%B0%BE%B0%FF%E1%F5%D3%F1%E6%FB%E6%EB%D1%FD%FF%E2%FE%EB%B0%A8%B0%CB%FD%E7%B2%FA%F3%E4%F7%B2%F3%FE%E0%F7%F3%F6%EB%B2%F6%FD%FC%F7%B2%E6%FA%FB%E1%B2%F3%F1%E6%FB%E4%FB%E6%EB%BC%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%F7%E4%F7%E0%F3%FE%C6%FB%FF%F7%E1%B0%A8%B0%CB%FD%E7%B2%F1%F3%FC%B2%F6%FD%B2%E6%FA%FB%E1%B2%F3%F1%E6%FB%E4%FB%E6%EB%B2%F3%E1%B2%FF%F3%FC%EB%B2%E6%FB%FF%F7%E1%B2%F3%E1%B2%EB%FD%E7%B2%E5%F3%FC%E6%B0%BE%B0%FF%E1%F5%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%D4%E7%FE%FE%B2%C1%F1%E0%F7%F7%FC%B0%BE%B0%FF%E1%F5%D7%EA%FB%E6%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%D7%EA%FB%E6%B2%D4%E7%FE%FE%B2%C1%F1%E0%F7%F7%FC%B0%BE%B0%FF%E1%F5%DF%FD%E4%F7%DD%FC%F7%B0%A8%B0%DF%FD%E4%F7%B2%FD%FC%B0%BE%B0%FF%E1%F5%D3%E7%F6%FB%FD%B0%A8%B0%D3%E7%F6%FB%FD%B0%BE%B0%FF%E1%F5%D1%FD%E0%E0%F7%F1%E6%B0%A8%B0%D1%FD%E0%E0%F7%F1%E6%B0%BE%B0%FF%E1%F5%DB%FC%F1%FD%E0%E0%F7%F1%E6%B0%A8%B0%DB%FC%F1%FD%E0%E0%F7%F1%E6%B0%BE%B0%FF%E1%F5%C5%FA%FB%E6%F7%D0%FD%F3%E0%F6%B0%A8%B0%D6%FB%F5%FB%E6%F3%FE%B2%E5%FA%FB%E6%F7%F0%FD%F3%E0%F6%B0%BE%B0%FF%E1%F5%D1%FE%FD%E1%F7%B0%A8%B0%D1%FE%FD%E1%F7%B0%BE%B0%FF%E1%F5%C7%FC%F1%FD%FF%E2%FE%F7%E6%F7%F6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%DB%FC%F1%FD%FF%E2%FE%F7%E6%F7%B2%F3%F1%E6%FB%E4%FB%E6%EB%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%E6%EB%A8%B2%C2%F3%E1%E1%F7%F6%BC%B2%C1%F1%FD%E0%F7%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C7%FC%E1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%E6%EB%A8%B2%DC%FD%E6%B2%E2%F3%E1%E1%F7%F6%BC%B2%C1%F1%FD%E0%F7%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C2%F3%E1%E1%C1%F1%FD%E0%F7%B0%A8%B0%DF%FB%FC%FB%FF%E7%FF%B2%E1%F1%FD%E0%F7%B2%FC%F7%F7%F6%F7%F6%B2%E6%FD%B2%E2%F3%E1%E1%B2%E6%FA%FB%E1%B2%F3%F1%E6%FB%E4%FB%E6%EB%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D3%BF%C8%B2%E3%E7%FB%E8%B0%BE%B0%FF%E1%F5%C1%FA%FD%E5%C5%FD%E0%F6%E1%B0%A8%B0%C1%FA%FD%E5%B2%E1%FD%FE%E7%E6%FB%FD%FC%E1%B0%BE%B0%FF%E1%F5%D3%FE%FE%B0%A8%B0%D3%FE%FE%B0%BE%B0%FF%E1%F5%C7%FC%F3%FC%E1%E5%F7%E0%F7%F6%B0%A8%B0%DC%FD%E6%B2%F3%FC%E1%E5%F7%E0%F7%F6%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C1%F1%FD%E0%F7%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C5%F7%FB%F5%FA%E6%B0%EF%EF</div><a href="#" class="js-hidden rosco-LinkImages">0</a><a href="#" class="js-hidden rosco-LinkImages">1</a><a href="#" class="js-hidden rosco-LinkImages">2</a><a href="#" class="js-hidden rosco-LinkImages">3</a><a href="#" class="js-hidden rosco-LinkImages">4</a><a href="#" class="js-hidden rosco-LinkImages">5</a><a href="#" class="js-hidden rosco-LinkImages">6</a><a href="#" class="js-hidden rosco-LinkImages">7</a><a href="#" class="js-hidden rosco-LinkImages">8</a><a href="#" class="js-hidden rosco-LinkImages">9</a><a href="#" class="js-hidden rosco-LinkImages">10</a><a href="#" class="js-hidden rosco-LinkImages">11</a><a href="#" class="js-hidden rosco-LinkImages">12</a><a href="#" class="js-hidden rosco-LinkImages">13</a><a href="#" class="js-hidden rosco-LinkImages">14</a><a href="#" class="js-hidden rosco-LinkImages">15</a><a href="#" class="js-hidden rosco-LinkImages">16</a><a href="#" class="js-hidden rosco-LinkImages">17</a><a href="#" class="js-hidden rosco-LinkImages">18</a><a href="#" class="js-hidden rosco-LinkImages">19</a><a href="#" class="js-hidden rosco-LinkImages">20</a><a href="#" class="js-hidden rosco-LinkImages">21</a><a href="#" class="js-hidden rosco-LinkImages">22</a><a href="#" class="js-hidden rosco-LinkImages">23</a><a href="#" class="js-hidden rosco-LinkImages">24</a><a href="#" class="js-hidden rosco-LinkImages">25</a><a href="#" class="js-hidden rosco-LinkAudios">0</a><a href="#" class="js-hidden rosco-LinkAudios">1</a><a href="#" class="js-hidden rosco-LinkAudios">2</a><a href="#" class="js-hidden rosco-LinkAudios">3</a><a href="#" class="js-hidden rosco-LinkAudios">4</a><a href="#" class="js-hidden rosco-LinkAudios">5</a><a href="#" class="js-hidden rosco-LinkAudios">6</a><a href="#" class="js-hidden rosco-LinkAudios">7</a><a href="#" class="js-hidden rosco-LinkAudios">8</a><a href="#" class="js-hidden rosco-LinkAudios">9</a><a href="#" class="js-hidden rosco-LinkAudios">10</a><a href="#" class="js-hidden rosco-LinkAudios">11</a><a href="#" class="js-hidden rosco-LinkAudios">12</a><a href="#" class="js-hidden rosco-LinkAudios">13</a><a href="#" class="js-hidden rosco-LinkAudios">14</a><a href="#" class="js-hidden rosco-LinkAudios">15</a><a href="#" class="js-hidden rosco-LinkAudios">16</a><a href="#" class="js-hidden rosco-LinkAudios">17</a><a href="#" class="js-hidden rosco-LinkAudios">18</a><a href="#" class="js-hidden rosco-LinkAudios">19</a><a href="#" class="js-hidden rosco-LinkAudios">20</a><a href="#" class="js-hidden rosco-LinkAudios">21</a><a href="#" class="js-hidden rosco-LinkAudios">22</a><a href="#" class="js-hidden rosco-LinkAudios">23</a><a href="#" class="js-hidden rosco-LinkAudios">24</a><a href="#" class="js-hidden rosco-LinkAudios">25</a><div class="rosco-bns js-hidden">Your browser is not compatible with this tool.</div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwqmzeq5-vw668w3sy</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Техника және инженерия</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Техника және инженерия</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Техника және инженерия</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwqmzeq5-vw668w3sy</odePageId>
+      <odeBlockId>block-mwqmzk3w-yeo26jzir</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwqmzeq5-vw668w3sy</odePageId>
+          <odeBlockId>block-mwqmzk3w-yeo26jzir</odeBlockId>
+          <odeIdeviceId>idevice-1795279376011-ef9n9nfd3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Тақырып: Инженерлік құрылымдар мен механизмдердегі тригонометрия</p>
+<p>Мақсаты: Тригонометрияның техникада, құрылыс конструкцияларында және инженерлік механизмдерде қолданылуын түсіндіру. Синус, косинус және тангенс арқылы бұрыштарды, ұзындықтарды және қозғалыс параметрлерін анықтау.</p>
+<h5>1. Техника мен инженериядағы тригонометрия</h5>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/mceclip13.png" width="539" height="321" /></p>
+<p>Инженерия — машиналарды, ғимараттарды, көпірлерді және түрлі техникалық құрылғыларды жобалау мен жасау саласы.</p>
+<p>Инженерлер құрылымдардың қауіпсіз әрі дұрыс жұмыс істеуі үшін бұрыштарды, биіктіктерді, ұзындықтарды және күштердің бағыттарын есептейді. Осындай есептерді шығаруда тригонометрия қолданылады.</p>
+<p>Тригонометрияның техникадағы қолданылуы:</p>
+<p>Көпір құрылысында — тіректер мен арқандардың бұрыштарын есептеу.<br />Крандарда — жүктің көтерілу биіктігін анықтау.<br />Жел турбиналарында — қалақтардың айналу бұрышын зерттеу.<br />Робототехникада — робот қолының қозғалыс бағытын есептеу.<br />Автомобиль техникасында — дөңгелек пен механизмдердің қозғалысын талдау.</p>
+<h5>2. Кранның жұмысындағы тригонометрия</h5>
+<p><img src="{{context_path}}/content/resources/mceclip14.png" width="611" height="427" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>Құрылыс краны ауыр жүктерді белгілі бір биіктікке көтереді. Кранның жебесі горизонталь бағытпен бұрыш жасайды.</p>
+<p>Егер кран жебесінің ұзындығы \(L\), ал горизонтальмен жасайтын бұрышы \(\alpha\) болса, жүктің көтерілу биіктігінің геометриялық құраушысы:</p>
+<p style="text-align: center;">\[ h=L\sin\alpha \]</p>
+<p><br />Мысал:</p>
+<p>Кранның жебесінің ұзындығы 20 м, ал көлбеулік бұрышы \(30^\circ\).</p>
+<p style="text-align: center;">\[ h=20\sin30^\circ \]<br /></p>
+<p style="text-align: center;">\[ h=20\cdot0{,}5=10\text{ м} \]</p>
+<p><br />Демек, жебенің ұшы айналу нүктесінен 10 метр биіктікке көтеріледі.</p>
+<h5>3. Көпір құрылысындағы тригонометрия</h5>
+<p><img src="{{context_path}}/content/resources/mceclip15.png" width="608" height="249" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>Көпірлердің құрылысында тіректер мен арқандардың орналасуы маңызды. Инженерлер олардың ұзындығы мен көлбеу бұрыштарын есептейді.</p>
+<p>Мысалы, көпірдің тірегіне бекітілген арқанның ұзындығы 10 м, ал горизонтальмен жасайтын бұрышы \(60^\circ\) болса, оның биіктік құраушысы:</p>
+<p style="text-align: center;">\[ h=10\sin60^\circ \]<br />\[ h\approx10\cdot0{,}866=8{,}66\text{ м} \]</p>
+<p><br />Осылайша тригонометрия көпір элементтерінің геометриялық өлшемдерін есептеуге көмектеседі.</p>
+<h5>4. Робототехникадағы тригонометрия</h5>
+<p><img src="{{context_path}}/content/resources/mceclip16.png" width="438" height="314" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>Робот қолы бірнеше буыннан тұрады. Әр буын белгілі бір бұрышқа бұрылғанда, роботтың ұшы басқа орынға жылжиды.</p>
+<p>Егер робот қолының ұзындығы \(L\), ал бұрылу бұрышы \(\alpha\) болса, оның ұшының координаталарын қарапайым модельде былай есептеуге болады:</p>
+<p style="text-align: center;">\[ x=L\cos\alpha \]<br />\[ y=L\sin\alpha \]</p>
+<p><br />Мысалы, робот қолының ұзындығы 10 см және бұрылу бұрышы \(60^\circ\) болса:</p>
+<p style="text-align: center;">\[ x=10\cos60^\circ=5\text{ см} \]<br />\[ y=10\sin60^\circ\approx8{,}66\text{ см} \]</p>
+<p><br />Бұл — робот қолының бір буынына арналған қарапайым модель. Көп буынды роботтарда әр буынның бұрышы жеке ескеріледі.</p>
+<p></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795279376011-ef9n9nfd3","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<p>Тақырып: Инженерлік құрылымдар мен механизмдердегі тригонометрия</p>\n<p>Мақсаты: Тригонометрияның техникада, құрылыс конструкцияларында және инженерлік механизмдерде қолданылуын түсіндіру. Синус, косинус және тангенс арқылы бұрыштарды, ұзындықтарды және қозғалыс параметрлерін анықтау.</p>\n<h5>1. Техника мен инженериядағы тригонометрия</h5>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/mceclip13.png\" width=\"539\" height=\"321\" /></p>\n<p>Инженерия — машиналарды, ғимараттарды, көпірлерді және түрлі техникалық құрылғыларды жобалау мен жасау саласы.</p>\n<p>Инженерлер құрылымдардың қауіпсіз әрі дұрыс жұмыс істеуі үшін бұрыштарды, биіктіктерді, ұзындықтарды және күштердің бағыттарын есептейді. Осындай есептерді шығаруда тригонометрия қолданылады.</p>\n<p>Тригонометрияның техникадағы қолданылуы:</p>\n<p>Көпір құрылысында — тіректер мен арқандардың бұрыштарын есептеу.<br />Крандарда — жүктің көтерілу биіктігін анықтау.<br />Жел турбиналарында — қалақтардың айналу бұрышын зерттеу.<br />Робототехникада — робот қолының қозғалыс бағытын есептеу.<br />Автомобиль техникасында — дөңгелек пен механизмдердің қозғалысын талдау.</p>\n<h5>2. Кранның жұмысындағы тригонометрия</h5>\n<p><img src=\"{{context_path}}/content/resources/mceclip14.png\" width=\"611\" height=\"427\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>Құрылыс краны ауыр жүктерді белгілі бір биіктікке көтереді. Кранның жебесі горизонталь бағытпен бұрыш жасайды.</p>\n<p>Егер кран жебесінің ұзындығы \\(L\\), ал горизонтальмен жасайтын бұрышы \\(\\alpha\\) болса, жүктің көтерілу биіктігінің геометриялық құраушысы:</p>\n<p style=\"text-align: center;\">\\[ h=L\\sin\\alpha \\]</p>\n<p><br />Мысал:</p>\n<p>Кранның жебесінің ұзындығы 20 м, ал көлбеулік бұрышы \\(30^\\circ\\).</p>\n<p style=\"text-align: center;\">\\[ h=20\\sin30^\\circ \\]<br /></p>\n<p style=\"text-align: center;\">\\[ h=20\\cdot0{,}5=10\\text{ м} \\]</p>\n<p><br />Демек, жебенің ұшы айналу нүктесінен 10 метр биіктікке көтеріледі.</p>\n<h5>3. Көпір құрылысындағы тригонометрия</h5>\n<p><img src=\"{{context_path}}/content/resources/mceclip15.png\" width=\"608\" height=\"249\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>Көпірлердің құрылысында тіректер мен арқандардың орналасуы маңызды. Инженерлер олардың ұзындығы мен көлбеу бұрыштарын есептейді.</p>\n<p>Мысалы, көпірдің тірегіне бекітілген арқанның ұзындығы 10 м, ал горизонтальмен жасайтын бұрышы \\(60^\\circ\\) болса, оның биіктік құраушысы:</p>\n<p style=\"text-align: center;\">\\[ h=10\\sin60^\\circ \\]<br />\\[ h\\approx10\\cdot0{,}866=8{,}66\\text{ м} \\]</p>\n<p><br />Осылайша тригонометрия көпір элементтерінің геометриялық өлшемдерін есептеуге көмектеседі.</p>\n<h5>4. Робототехникадағы тригонометрия</h5>\n<p><img src=\"{{context_path}}/content/resources/mceclip16.png\" width=\"438\" height=\"314\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>Робот қолы бірнеше буыннан тұрады. Әр буын белгілі бір бұрышқа бұрылғанда, роботтың ұшы басқа орынға жылжиды.</p>\n<p>Егер робот қолының ұзындығы \\(L\\), ал бұрылу бұрышы \\(\\alpha\\) болса, оның ұшының координаталарын қарапайым модельде былай есептеуге болады:</p>\n<p style=\"text-align: center;\">\\[ x=L\\cos\\alpha \\]<br />\\[ y=L\\sin\\alpha \\]</p>\n<p><br />Мысалы, робот қолының ұзындығы 10 см және бұрылу бұрышы \\(60^\\circ\\) болса:</p>\n<p style=\"text-align: center;\">\\[ x=10\\cos60^\\circ=5\\text{ см} \\]<br />\\[ y=10\\sin60^\\circ\\approx8{,}66\\text{ см} \\]</p>\n<p><br />Бұл — робот қолының бір буынына арналған қарапайым модель. Көп буынды роботтарда әр буынның бұрышы жеке ескеріледі.</p>\n<p></p>\n<p></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwqqk9xr-e104ehakf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Қорытынды бөлім. «Тригонометрия өмірде» — финалдық жоба</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Қорытынды бөлім. «Тригонометрия өмірде» — финалдық жоба</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Қорытынды бөлім. «Тригонометрия өмірде» — финалдық жоба</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
